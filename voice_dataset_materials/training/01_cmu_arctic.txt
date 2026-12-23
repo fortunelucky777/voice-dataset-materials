@@ -1,0 +1,333 @@
+==============================================================================
+CMU ARCTIC SENTENCES
+314 sentences, 2806 words, about 20.0 minutes at 140 words per minute
+==============================================================================
+Source: CMU ARCTIC prompt list (festvox.org). Licence: Public domain text; CMU ARCTIC prompt list (c) 2003 Carnegie Mellon University, free-use licence.
+These sentences come from old books. Some are questions printed without a question mark.
+Read each one as a plain, clear sentence.
+
+HOW TO READ
+- Read only the sentence text. Do not read the IDs in [square brackets].
+- Words in (round brackets) are style hints. Do not read them aloud.
+- Read at your normal pace, in your natural voice and accent.
+- Leave about one second of silence between sentences.
+- If you make a mistake, pause, then read the whole sentence again.
+- Take a short break and drink water at every BREAK line.
+
+[TR-ARC-001] The eastern heavens were equally spectacular.
+[TR-ARC-002] He had comparatively no advantages at first.
+[TR-ARC-003] The fourth and fifth days passed without any developments.
+[TR-ARC-004] His immaculate appearance was gone.
+[TR-ARC-005] Their love burned with increasing brightness.
+[TR-ARC-006] Hardly were our plans made public before we were met by powerful opposition.
+[TR-ARC-007] Violent life and athletic sports had never appealed to me.
+[TR-ARC-008] But already he had composed himself.
+[TR-ARC-009] I came for information more out of curiosity than anything else.
+[TR-ARC-010] They have won popular sentiment through the newspapers.
+[TR-ARC-011] The singing voice approached rapidly.
+[TR-ARC-012] To my surprise he began to show actual enthusiasm in my favor.
+[TR-ARC-013] His abnormal power of vision made abstractions take on concrete form.
+[TR-ARC-014] Its diameter was not more than two hundred yards.
+[TR-ARC-015] I just do appreciate it without being able to express my feelings.
+[TR-ARC-016] Violation of this law was made a high misdemeanor and punished accordingly.
+[TR-ARC-017] I'll go over tomorrow afternoon.
+[TR-ARC-018] Something about it seemed to fascinate him, to challenge his presence.
+[TR-ARC-019] We are both children together.
+[TR-ARC-020] So far as flags were concerned, they were beyond all jurisdiction.
+[TR-ARC-021] Clubs and balls and cities grew to be only memories.
+[TR-ARC-022] Halfway around the track one donkey got into an argument with its rider.
+[TR-ARC-023] A wildly exciting time was his during the week preceding Thursday the eighteenth.
+[TR-ARC-024] The temperature dropped to fifty below zero and remained there the whole trip.
+[TR-ARC-025] By that answer my professional medical prestige stood or fell.
+[TR-ARC-026] Enters now the psychology of the situation.
+[TR-ARC-027] There was something pathetic in the girl's attitude now.
+[TR-ARC-028] He gave no reason, but his motive was obvious enough.
+[TR-ARC-029] Philip did not pursue the subject.
+[TR-ARC-030] This also became part of the daily schedule.
+[TR-ARC-031] But here amongst ourselves let us speak out.
+[TR-ARC-032] The moon had already begun its westward decline.
+[TR-ARC-033] I forgot how easily I had taught myself from the printed page.
+[TR-ARC-034] I'd sooner have my chips back.
+[TR-ARC-035] There followed a roar that shook the earth.
+[TR-ARC-036] You were making them talk shop, Ruth charged him.
+[TR-ARC-037] The girl faced him, her eyes shining with sudden fear.
+[TR-ARC-038] And this was their sole conversation throughout the meal.
+[TR-ARC-039] It was my reports from the north which chiefly induced people to buy.
+[TR-ARC-040] One great drawback to farming in California is our long dry summer.
+[TR-ARC-041] It lived in perpetual apprehension of that quarter of the compass.
+[TR-ARC-042] Tomorrow I'm going after that bear, he said.
+[TR-ARC-043] They had no fixed values, to be altered by adjectives and adverbs.
+[TR-ARC-044] These rumors may even originate with us.
+[TR-ARC-045] It would help to tide me along until I got steady employment.
+[TR-ARC-046] If you only could know how I thank you.
+[TR-ARC-047] I also understand that similar branch organizations have made their appearance in Europe.
+[TR-ARC-048] Fresh meat they failed to obtain.
+[TR-ARC-049] The life there was healthful and athletic, but too juvenile.
+[TR-ARC-050] You live on an income which your father earned.
+[TR-ARC-051] He was pressing beyond the limits of his vocabulary.
+[TR-ARC-052] He went down in midstream, searching the shadows of both shores.
+[TR-ARC-053] Now animals do not like mockery.
+[TR-ARC-054] They were artists, not biologists.
+[TR-ARC-055] They only had a little thirty thousand dollar fire.
+[TR-ARC-056] I was still weak from my prolonged immersion.
+[TR-ARC-057] But life's worth more than cash, she argued.
+[TR-ARC-058] Ah, we were very close together in that moment.
+[TR-ARC-059] Points of view, new ideas, life.
+[TR-ARC-060] So we have to fit the boat throughout with oil lamps as well.
+[TR-ARC-061] This one hope was destroyed as quickly as it was born.
+[TR-ARC-062] He read his fragments aloud.
+[TR-ARC-063] Sometimes her dreams were filled with visions.
+[TR-ARC-064] I'm playing a single hand in what looks like a losing game.
+[TR-ARC-065] Any average young fellow can teach himself in a week.
+[TR-ARC-066] Yet, behind them there was another and more powerful motive.
+[TR-ARC-067] We don't see ourselves as foolish.
+[TR-ARC-068] In a flash Philip followed its direction.
+[TR-ARC-069] They are coming ashore, whoever they are.
+[TR-ARC-070] The farmer works the soil and produces grain.
+[TR-ARC-071] With these arguments he convinced himself that he should go on alone.
+[TR-ARC-072] Her mouth opened, but instead of speaking she drew a long sigh.
+[TR-ARC-073] They edged nearer, and stood shoulder to shoulder facing their world.
+[TR-ARC-074] The awe of man rushed over him again.
+[TR-ARC-075] He heard a sound which brought him quickly into consciousness of day.
+[TR-ARC-076] And now put yourself in my place for a moment.
+[TR-ARC-077] She was even more beautiful than when I saw her, before.
+[TR-ARC-078] Very few people knew of the existence of this law.
+[TR-ARC-079] The boy hesitated, then mastered his temper.
+[TR-ARC-080] So unexpected was my charge that I knocked him off his feet.
+[TR-ARC-081] He cried in such genuine dismay that she broke into hearty laughter.
+[TR-ARC-082] The voyage was our idea of a good time.
+[TR-ARC-083] We'll have to watch our chances.
+[TR-ARC-084] Take my advice and accept the vacation.
+[TR-ARC-085] Two years ago I gave up civilization for this.
+[TR-ARC-086] It is very plausible to such people, a most convincing hypothesis.
+[TR-ARC-087] After all, the picture was only a resemblance.
+[TR-ARC-088] I can't go elsewhere, by your own account.
+[TR-ARC-089] Philip dropped back into his chair.
+[TR-ARC-090] Everything was working smoothly, better than I had expected.
+[TR-ARC-091] A little before dawn of the day following, the fire relief came.
+[TR-ARC-092] You must sleep, he urged.
+[TR-ARC-093] But he no longer cared quite so much for that form of diversion.
+[TR-ARC-094] We saw your light, and thought you wouldn't mind a call.
+[TR-ARC-095] He lifted his eyes, and a strange cry burst from his lips.
+[TR-ARC-096] A flying arrow passed between us.
+[TR-ARC-097] She added, with genuine sympathy in her face and voice.
+[TR-ARC-098] Their supply of grub was gone.
+[TR-ARC-099] One by one the boys were captured.
+[TR-ARC-100] Illuminating oil was becoming all profit.
+[TR-ARC-101] He told himself that as he washed himself and groomed his disheveled clothes.
+[TR-ARC-102] There is that magnificent Bob, eating his head off in the stable.
+[TR-ARC-103] Seventeen, no, eighteen days ago.
+[TR-ARC-104] His reward should have been peace and repose.
+[TR-ARC-105] Philip began to feel that he had foolishly overestimated his strength.
+[TR-ARC-106] I learned it myself in English ships.
+[TR-ARC-107] Each improvement makes the value of everything else pump up.
+[TR-ARC-108] Surely I will excuse you, she cried.
+[TR-ARC-109] Down there the earth was already swelling with life.
+[TR-ARC-110] But there came no promise from the bow of the canoe.
+[TR-ARC-111] It took him half an hour to reach the edge of it.
+[TR-ARC-112] Whoever lived on the ranch did that.
+[TR-ARC-113] Youth had come back to her, freed from the yoke of oppression.
+[TR-ARC-114] Straight out they swam, their heads growing smaller and smaller.
+[TR-ARC-115] They must have been swept away by the chaotic currents.
+[TR-ARC-116] Their forces were already moving into the north country.
+[TR-ARC-117] You have all the advantage.
+[TR-ARC-118] Both Johnny and his mother shuffled their feet as they walked.
+[TR-ARC-119] He deluged me, overwhelmed me with argument.
+[TR-ARC-120] From the source of light a harsh voice said.
+[TR-ARC-121] I lost my balance and pitched head foremost into the ooze.
+[TR-ARC-122] Just the same I'd sooner be myself than have book indigestion.
+[TR-ARC-123] Philip made no effort to follow.
+[TR-ARC-124] You don't catch me at any such foolishness.
+[TR-ARC-125] I suppose you wonder why she is coming up here.
+[TR-ARC-126] O'Brien had been a clean living young man with ideals.
+[TR-ARC-127] He began to follow the footprints of the dog.
+[TR-ARC-128] And their chief virtue lies in that they will never wear out.
+[TR-ARC-129] In her haste to get away she had forgotten these things.
+[TR-ARC-130] Then he stepped back with a low cry of pleasure.
+[TR-ARC-131] He drank of the water cautiously.
+[TR-ARC-132] The emotion which she had suppressed burst forth now in a choking sob.
+[TR-ARC-133] Only, it is so wonderful, so almost impossible to believe.
+[TR-ARC-134] You, you would not keep the truth from me.
+[TR-ARC-135] For such countries nothing remained but reorganization.
+[TR-ARC-136] Only the chance sound had led him to observe them.
+[TR-ARC-137] It seemed the ordained order of things that dogs should work.
+[TR-ARC-138] We must give ourselves and not our money alone.
+[TR-ARC-139] This is my fifth voyage.
+[TR-ARC-140] But there was something even more startling than this resemblance.
+[TR-ARC-141] It was a curious coincidence.
+[TR-ARC-142] We could throw stones with our feet.
+[TR-ARC-143] Together they ate the rabbit.
+[TR-ARC-144] I was about to do this when cooler judgment prevailed.
+[TR-ARC-145] She obeyed, shrinking back with the baby in her arms.
+[TR-ARC-146] They were three hundred yards apart.
+[TR-ARC-147] I never allow what can't be changed to annoy me.
+[TR-ARC-148] Daylight found himself charmed and made curious by the little man.
+[TR-ARC-149] King took every advantage he knew.
+[TR-ARC-150] The boy threw back his head with pride.
+[TR-ARC-151] I should like to engage just for one whole life in that.
+[TR-ARC-152] He moved his position, and the illusion was gone.
+[TR-ARC-153] I graduated last of my class.
+[TR-ARC-154] That's why its boundaries are all gouged and jagged.
+[TR-ARC-155] Joan cried, with shining eyes.
+[TR-ARC-156] They ran the canoe in and climbed the high earth bank.
+[TR-ARC-157] You were going to leave after you saw me on the rock.
+
+----- BREAK: rest for one or two minutes, drink some water -----
+
+[TR-ARC-158] Very early in my life, I separated from my mother.
+[TR-ARC-159] The questions may have come vaguely in his mind.
+[TR-ARC-160] But it contributed to the smash.
+[TR-ARC-161] These quick little joys of hers were sources of joy to him.
+[TR-ARC-162] My age, in years, is twenty two.
+[TR-ARC-163] Those are my oysters, he said at last.
+[TR-ARC-164] And you always want to see it in the superlative degree.
+[TR-ARC-165] The night was calm and snowy.
+[TR-ARC-166] He looked like one who had passed through an uncomfortable hour or two.
+[TR-ARC-167] They are his tongue, by which he makes his knowledge articulate.
+[TR-ARC-168] Like a flash he launched himself into the feathered mass of the owl.
+[TR-ARC-169] That is what distinguishes all of us from the lower animals.
+[TR-ARC-170] As I say, he had tapped the message very rapidly.
+[TR-ARC-171] We were now good friends.
+[TR-ARC-172] Yield yourself to the waters that are ripping and tearing at you.
+[TR-ARC-173] Without them he could not run his empire.
+[TR-ARC-174] The added weight had a velocity of fifteen miles per hour.
+[TR-ARC-175] He saw all men in the business game doing this.
+[TR-ARC-176] Crickets began to chirp, and more geese and ducks flew overhead.
+[TR-ARC-177] Nowhere did the raw earth appear.
+[TR-ARC-178] Wash your hands of me.
+[TR-ARC-179] There was one difficulty, however.
+[TR-ARC-180] We are cooking on the coal stove and on the oil burners.
+[TR-ARC-181] But a strange thing happened.
+[TR-ARC-182] He had proved it today, with his amateurish and sophomoric productions.
+[TR-ARC-183] He had peeled off his shirt and was wildly waving it.
+[TR-ARC-184] Eggshell is not good to eat.
+[TR-ARC-185] This was when the explosion occurred.
+[TR-ARC-186] I pulled, suddenly, with all my might.
+[TR-ARC-187] So cheer up, and give us your paw.
+[TR-ARC-188] For the twentieth time that evening the two men shook hands.
+[TR-ARC-189] The journey was continued at dawn.
+[TR-ARC-190] I have to be careful of them, as they tear very easily.
+[TR-ARC-191] There is more behind this than a mere university ideal.
+[TR-ARC-192] The flush was gone from her face.
+[TR-ARC-193] See the length of the body and that elongated neck.
+[TR-ARC-194] Oh, it's just a novel, a love story.
+[TR-ARC-195] A big canvas tent was the first thing to come within his vision.
+[TR-ARC-196] Burnt out like the crater of a volcano.
+[TR-ARC-197] You see, we were teaching ourselves.
+[TR-ARC-198] Thirty pounds, said the captain with finality.
+[TR-ARC-199] They ought to pass here some time today.
+[TR-ARC-200] Such things had occurred before, he told Philip.
+[TR-ARC-201] You were looking squeamish this afternoon, he began.
+[TR-ARC-202] They are big trees and require plenty of room.
+[TR-ARC-203] Exciting times are the lot of the fish patrol.
+[TR-ARC-204] I, I beg pardon, he drawled.
+[TR-ARC-205] Bill lingered, contemplating his work with artistic appreciation.
+[TR-ARC-206] There has been a change, she interrupted him.
+[TR-ARC-207] We would not spend another such night.
+[TR-ARC-208] But it won't continue, she said with easy confidence.
+[TR-ARC-209] It was like the beating of hoofs.
+[TR-ARC-210] On the far corner of the compound fence a hawk brooded.
+[TR-ARC-211] Here he got a fresh thrill.
+[TR-ARC-212] I was in New York when the crash came.
+[TR-ARC-213] I never saw anything like her in my life.
+[TR-ARC-214] He was an athlete and a giant.
+[TR-ARC-215] Unconsciously, our yells and exclamations yielded to this rhythm.
+[TR-ARC-216] Beyond refusing to sell us food, they left us to ourselves.
+[TR-ARC-217] The history of the eighteenth century is written, Ernest prompted.
+[TR-ARC-218] He drew in a deep breath as he looked at them.
+[TR-ARC-219] Her words sent a strange chill through Philip.
+[TR-ARC-220] There was nothing for us but the wide raw ocean.
+[TR-ARC-221] And after the bath a shave would not be bad.
+[TR-ARC-222] I want to know how all this is possible.
+[TR-ARC-223] Meanwhile I'll go out to breathe a spell.
+[TR-ARC-224] Ah, it is growing dark and darker.
+[TR-ARC-225] About him, everywhere, were the evidences of luxury and of age.
+[TR-ARC-226] In that case he could not miss them, if he used caution.
+[TR-ARC-227] The date was nearly eighteen years old.
+[TR-ARC-228] He is too keenly intelligent, too sharply sensitive, successfully to endure.
+[TR-ARC-229] And there was a dog that barked.
+[TR-ARC-230] But I did not enjoy it long.
+[TR-ARC-231] He placed his paw on one, and its movements were accelerated.
+[TR-ARC-232] He saw only the effect in a general, sketchy way.
+[TR-ARC-233] And so early in the voyage, too.
+[TR-ARC-234] A sinewy hand, dripping with water, was clutching the rail.
+[TR-ARC-235] By virtue of that power we shall remain in power.
+[TR-ARC-236] I am sure it must have been some adventure.
+[TR-ARC-237] Nor would it thaw out his hands and feet.
+[TR-ARC-238] She saw the answer in his face.
+[TR-ARC-239] It will break our hearts and our backs to hoist anchor by hand.
+[TR-ARC-240] Your price, my son, is just about thirty per week.
+[TR-ARC-241] You read the quotations in today's paper.
+[TR-ARC-242] Her beautiful hair was done up in shining coils.
+[TR-ARC-243] And now behold the perversity of things.
+[TR-ARC-244] The boy at the wheel lost his head.
+[TR-ARC-245] She nodded, and her eyes grew soft and moist.
+[TR-ARC-246] A cry of joy burst from Philip's lips.
+[TR-ARC-247] We have plenty of capital ourselves, and yet we want more.
+[TR-ARC-248] I don't know why you're here at all.
+[TR-ARC-249] The butchers and meat cutters refused to handle meat destined for unfair restaurants.
+[TR-ARC-250] Take away their foreman and they wouldn't be worth their grub.
+[TR-ARC-251] Now you're coming down to business, Phil, he exclaimed.
+[TR-ARC-252] And twenty men could hold it with spears and arrows.
+[TR-ARC-253] He moved away as quietly as he had come.
+[TR-ARC-254] I can't argue with you, and you know that.
+[TR-ARC-255] She was trying to pass the apron string around him.
+[TR-ARC-256] His infernal chattering worries me even now as I think of it.
+[TR-ARC-257] Tomorrow it will be strong enough for you to stand upon.
+[TR-ARC-258] Here the explosion of mirth drowned him out.
+[TR-ARC-259] I had forgotten their existence.
+[TR-ARC-260] Quick was the disappointment in his face, yet smiling was the acquiescence.
+[TR-ARC-261] Then you can arrange yourself comfortably among these robes in the bow.
+[TR-ARC-262] Suppose you saw me at work through the window.
+[TR-ARC-263] And the air was growing chilly.
+[TR-ARC-264] I like to speculate upon the glorious future of man.
+[TR-ARC-265] I cannot follow you, she said.
+[TR-ARC-266] To my dearest and always appreciated friend, I submit myself.
+[TR-ARC-267] Each day she became a more vital part of him.
+[TR-ARC-268] This sound did not disturb the hush and awe of the place.
+[TR-ARC-269] Man could not conquer them.
+[TR-ARC-270] They look as though he had been drumming a piano all his life.
+[TR-ARC-271] Shorty turned to their employers.
+[TR-ARC-272] In a way he is my protege.
+[TR-ARC-273] Your father's fifth command, he nodded.
+[TR-ARC-274] For a time the exciting thrill of his adventure was gone.
+[TR-ARC-275] Her achievements with cocoanuts were a revelation.
+[TR-ARC-276] He was sure, now, of but few things.
+[TR-ARC-277] As to how she dressed, he had no ideas at all.
+[TR-ARC-278] He spat it out like so much venom.
+[TR-ARC-279] His outstretched arm dropped to his side, and he paused.
+[TR-ARC-280] Now our figuring was all right.
+[TR-ARC-281] Swiftly his eyes measured the situation.
+[TR-ARC-282] Fresh cases, still able to walk, they clustered about the spokesman.
+[TR-ARC-283] The ship should be in within a week or ten days.
+[TR-ARC-284] But he reconciled himself to it by an act of faith.
+[TR-ARC-285] Pebbles and dirt flew along with hair and fur.
+[TR-ARC-286] Nevertheless we found ourselves once more in the high seat of abundance.
+[TR-ARC-287] And yet if she came he had no words to say.
+[TR-ARC-288] There's not an iota of truth in it.
+[TR-ARC-289] And each year something happened, and I did not go.
+[TR-ARC-290] For a full minute he crouched and listened.
+[TR-ARC-291] From now on we're pals.
+[TR-ARC-292] Now run along, and tell them to hurry.
+[TR-ARC-293] But Martin smiled a superior smile.
+[TR-ARC-294] Suddenly his fingers closed tightly over the handkerchief.
+[TR-ARC-295] We never made another migration.
+[TR-ARC-296] The weeks had gone by, and no overt acts had been attempted.
+[TR-ARC-297] I saw it when she rolled.
+[TR-ARC-298] Yes, sir, he answered, with cheerful alacrity.
+[TR-ARC-299] The issue was not in doubt.
+[TR-ARC-300] The creative joy, I murmured.
+[TR-ARC-301] Jerry was so secure in his nook that he did not roll away.
+[TR-ARC-302] Her gray eyes were flashing, and her lips were quivering.
+[TR-ARC-303] They do not know the length of time of incubation.
+[TR-ARC-304] There were stir and bustle, new faces, and fresh facts.
+[TR-ARC-305] To these he gave castor oil.
+[TR-ARC-306] He caught himself with a jerk.
+[TR-ARC-307] He knew what taboos he was violating.
+[TR-ARC-308] I followed the line of the proposed railroad, looking for chances.
+[TR-ARC-309] A burst of laughter was his reward.
+[TR-ARC-310] Let us talk it over and find a way out.
+[TR-ARC-311] Below him the shadow was broken into a pool of rippling starlight.
+[TR-ARC-312] It is growing, every day, every hour.
+[TR-ARC-313] The time was considered auspicious.
+[TR-ARC-314] New idea, he volunteered, brand new idea.

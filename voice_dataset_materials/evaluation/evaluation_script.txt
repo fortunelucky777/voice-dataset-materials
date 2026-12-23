@@ -1,0 +1,200 @@
+==============================================================================
+EVALUATION SCRIPT - ENGLISH VOICE DATASET FOR RVC
+==============================================================================
+Total: 116 prompts, 1325 scripted words, about 10.5 minutes of speech.
+No sentence in this script appears in the training script.
+Do NOT use these recordings for training. Keep them apart, in their own folder, for testing the model.
+Record with the same microphone, room, and settings as the training session.
+
+HOW TO READ
+- Read only the sentence text. Do not read the IDs in [square brackets].
+- Words in (round brackets) are style hints. Do not read them aloud.
+- Read at your normal pace, in your natural voice and accent.
+- Leave about one second of silence between sentences.
+- If you make a mistake, pause, then read the whole sentence again.
+- Take a short break and drink water at every BREAK line.
+
+==============================================================================
+PART 1: CMU ARCTIC SENTENCES
+43 sentences, 405 words, about 2.9 minutes at 140 words per minute
+==============================================================================
+Source: CMU ARCTIC prompt list (festvox.org). Licence: Public domain text; CMU ARCTIC prompt list (c) 2003 Carnegie Mellon University, free-use licence.
+These sentences come from old books. Some are questions printed without a question mark.
+Read each one as a plain, clear sentence.
+
+[EV-ARC-001] Between him and all domestic animals there must be no hostilities.
+[EV-ARC-002] He considered the victory already his and stepped forward to the meat.
+[EV-ARC-003] He was determined now to maintain a more certain hold upon himself.
+[EV-ARC-004] In it there was something that was almost tragedy.
+[EV-ARC-005] He had fulfilled his duty and paid properly.
+[EV-ARC-006] But all my dreams violated this law.
+[EV-ARC-007] They laughed like two happy children.
+[EV-ARC-008] Accept a father's blessing, and with it, this.
+[EV-ARC-009] We had been chased by them ourselves, more than once.
+[EV-ARC-010] Not till the twentieth of May did the river break.
+[EV-ARC-011] Her eyes smiled truth at him as he came up the bank.
+[EV-ARC-012] We threaten to be of the one mind before the voyage is completed.
+[EV-ARC-013] She was built primarily to sail.
+[EV-ARC-014] You have associated with some of these men.
+[EV-ARC-015] His eyes never took themselves for an instant from his companion's face.
+[EV-ARC-016] Fifty yards ahead of her were the first of the rocks.
+[EV-ARC-017] Think of investing in such an adventure.
+[EV-ARC-018] The more his opponents grew excited, the more Ernest deliberately excited them.
+[EV-ARC-019] I'd say there was going to be a glorious scrap.
+[EV-ARC-020] When I came to I was waving my hat and murmuring ecstatically.
+[EV-ARC-021] Production is doubling and quadrupling upon itself.
+[EV-ARC-022] Thus had the raw wilderness prepared him for this day.
+[EV-ARC-023] They could not continue their method of producing surpluses.
+[EV-ARC-024] He confessed that the sketch had startled him.
+[EV-ARC-025] At first his progress was slow and erratic.
+[EV-ARC-026] Not a wheel moved in his empire.
+[EV-ARC-027] Now please give a plain statement of what occurred.
+[EV-ARC-028] It's only his indigestion I find fault with.
+[EV-ARC-029] Here we allow our solicitors to look after our legal work.
+[EV-ARC-030] They are not biologists nor sociologists.
+[EV-ARC-031] He boiled himself some coffee and sat down to wait.
+[EV-ARC-032] In the matter of curry she is a sheer genius.
+[EV-ARC-033] It was our river emerging like ourselves from the great swamp.
+[EV-ARC-034] We who have endured so much surely can endure a little more.
+[EV-ARC-035] And as never before, he was ready to obey.
+[EV-ARC-036] They closed now until his fingers were like cords of steel.
+[EV-ARC-037] Also, at regular intervals, he would mutter.
+[EV-ARC-038] Though the aurora still flamed, another day had begun.
+[EV-ARC-039] He was a head shorter than his companion, of almost delicate physique.
+[EV-ARC-040] But I am at the end of my resources.
+[EV-ARC-041] I have no idea, replied Philip.
+[EV-ARC-042] His newborn cunning gave him poise and control.
+[EV-ARC-043] He plodded on for half an hour, when the hallucination arose again.
+
+==============================================================================
+PART 2: PHONETICALLY BALANCED SENTENCES (ORIGINAL; REPLACES HARVARD SENTENCES)
+33 sentences, 274 words, about 2.0 minutes at 140 words per minute
+==============================================================================
+Source: Original (this project). Licence: CC0 1.0 (original text written for this project).
+These short sentences were written for this dataset in the style of the Harvard Sentences.
+They replace the Harvard Sentences, which have no clear licence (see sources.md).
+Read them clearly and evenly.
+
+[EV-PHB-001] Pour the thick soup into the deep blue bowl.
+[EV-PHB-002] A loud shout echoed through the empty hallway.
+[EV-PHB-003] He fixed the loose hinge with a small screw.
+[EV-PHB-004] The engine coughed twice and then went quiet.
+[EV-PHB-005] A cool breeze pushed the sailboat toward the shore.
+[EV-PHB-006] Tiny bubbles rose to the top of the glass.
+[EV-PHB-007] The crowd cheered as the players ran out.
+[EV-PHB-008] A single candle lit the whole small room.
+[EV-PHB-009] A sharp blade slices ripe tomatoes with ease.
+[EV-PHB-010] Write your address clearly on the large envelope.
+[EV-PHB-011] Soft music played while the guests arrived.
+[EV-PHB-012] Their shed is full of bikes and garden tools.
+[EV-PHB-013] Lift the lid slowly and let the steam out.
+[EV-PHB-014] The museum shows unusual treasures from the south.
+[EV-PHB-015] Spread the map out flat on the picnic table.
+[EV-PHB-016] The north wind whistled through the bare branches.
+[EV-PHB-017] The waiter poured coffee into a chipped white mug.
+[EV-PHB-018] Sweep the porch before the guests arrive.
+[EV-PHB-019] Feed the fish a pinch of food each morning.
+[EV-PHB-020] The artist mixed blue and yellow to make green.
+[EV-PHB-021] The village store sells stamps, thread, and matches.
+[EV-PHB-022] The huge wave soaked everyone on the deck.
+[EV-PHB-023] Zebras and giraffes gathered at the water hole.
+[EV-PHB-024] Knock twice and wait for an answer.
+[EV-PHB-025] Seven swans glided past the wooden jetty.
+[EV-PHB-026] A voice on the radio announced the final score.
+[EV-PHB-027] Leave your boots on the mat in the hall.
+[EV-PHB-028] A thousand stars filled the clear desert sky.
+[EV-PHB-029] Measure the width of the window before you buy blinds.
+[EV-PHB-030] Our aunt knits wool hats for every nephew.
+[EV-PHB-031] Hurry, the show begins at eight sharp.
+[EV-PHB-032] Beyond the ridge, the road drops toward the sea.
+[EV-PHB-033] Fresh paint made the old fence look new.
+
+==============================================================================
+PART 3: CONVERSATIONAL SENTENCES (TATOEBA CC0 + ORIGINAL SUPPLEMENT)
+36 sentences, 378 words, about 2.7 minutes at 140 words per minute
+==============================================================================
+Sources: Tatoeba (English, CC0 subset), licence CC0 1.0; plus original sentences, licence CC0 1.0 (original text written for this project).
+Read these as you would say them in a real conversation. Let questions sound like questions
+and let exclamations have energy.
+
+-- Everyday sentences --
+[EV-CNV-001] The first time I was told not to do that was Monday.
+[EV-CNV-002] Can you start out by telling us a little bit about yourself?
+[EV-CNV-003] I can't make out what letter this is supposed to be.
+[EV-CNV-004] You're a lot of things, Tom, but simple isn't one of them.
+[EV-CNV-005] If you run into a problem, just give me a call.
+[EV-CNV-006] You wouldn't have been able to see it from back there.
+[EV-CNV-007] I don't think you want to know the answer to that question.
+[EV-CNV-008] Would you be interested in this project?
+[EV-CNV-009] I heard something, but I don't know if it was anything.
+[EV-CNV-010] I don't need to be perfect the moment I start the job.
+[EV-CNV-011] I've come to trust them a lot more than I did for a while.
+[EV-CNV-012] We're going to press ahead despite everything.
+[EV-CNV-013] Does every star have planets?
+[EV-CNV-014] You don't look like anyone else in your family.
+[EV-CNV-015] I'm not a computer person.
+[EV-CNV-016] I think Tom and Mary love cats more than people.
+[EV-CNV-017] I can understand why Tom would lie in that situation.
+[EV-CNV-018] Why do you want to have the conversation in private?
+[EV-CNV-019] Believe me, it hasn't been going well for a long time!
+[EV-CNV-020] Never forget what Tom did for us today.
+[EV-CNV-021] I wish Tom would take better care of himself.
+[EV-CNV-022] What is your favorite movie of all time and why?
+[EV-CNV-023] I wouldn't believe that happened the way he said it did.
+[EV-CNV-024] Do you want me to just always tell you what you want to hear?
+[EV-CNV-025] I don't like it either, but that's just the way the system works.
+[EV-CNV-026] I expect to be done with training this week.
+[EV-CNV-027] If you could call me when you're free, that would be great!
+[EV-CNV-036] On an unusual occasion, we enjoy a treasure hunt by the oyster bay.
+
+-- Numbers, dates, and times --
+[EV-CNV-028] The train to the coast departs at seven forty-five from platform nine.
+[EV-CNV-029] Her birthday is on the third of November, the same day as mine.
+[EV-CNV-030] That will be twenty-two dollars and ninety-nine cents altogether.
+[EV-CNV-031] Please call me back at five five five, zero one nine eight.
+[EV-CNV-035] Thursday, the fourteenth of May, was the warmest day of the year.
+
+-- Expressive sentences (follow the style hint in round brackets) --
+[EV-CNV-032] (excited) Yes! That's exactly what I was hoping for!
+[EV-CNV-033] (worried) Oh no, I think I left my keys at the office.
+[EV-CNV-034] (polite) Could you say that again a little more slowly, please?
+
+==============================================================================
+PART 4: CONTINUOUS NARRATION AND DIALOGUE
+2 passages, 268 words, about 1.9 minutes at 140 words per minute
+==============================================================================
+Source: Project Gutenberg eBook #48320, 'Adventures of Sherlock Holmes' by Arthur Conan Doyle. Licence: Public domain in the USA (first published 1892).
+Read this like an audiobook. Keep going through small slips. Change your voice a little for
+each speaker if that feels natural. The text is from 1892, so a few words are old-fashioned.
+Say them the way that feels natural to you. Examples: 'clew' is an old spelling of 'clue';
+a 'billycock' is a kind of hat; a 'commissionaire' is a uniformed doorman; 'jollification'
+means a party.
+
+[EV-NAR-01]
+It was a cold morning of the early spring, and we sat after breakfast on either side of a cheery fire in the old room at Baker Street. A thick fog rolled down between the lines of dun-colored houses, and the opposing windows loomed like dark, shapeless blurs through the heavy yellow wreaths. Our gas was lit, and shone on the white cloth and glimmer of china and metal, for the table had not been cleared yet. Sherlock Holmes had been silent all the morning, dipping continuously into the advertisement columns of a succession of papers, until at last, having apparently given up his search, he had emerged in no very sweet temper to lecture me upon my literary shortcomings.
+
+[EV-NAR-02]
+"At the same time," he remarked, after a pause, during which he had sat puffing at his long pipe and gazing down into the fire, "you can hardly be open to a charge of sensationalism, for out of these cases which you have been so kind as to interest yourself in, a fair proportion do not treat of crime, in its legal sense, at all. The small matter in which I endeavored to help the King of Bohemia, the singular experience of Miss Mary Sutherland, the problem connected with the man with the twisted lip, and the incident of the noble bachelor, were all matters which are outside the pale of the law. But in avoiding the sensational, I fear that you may have bordered on the trivial."
+
+"The end may have been so," I answered, "but the methods I hold to have been novel and of interest."
+
+
+==============================================================================
+PART 5: UNSCRIPTED PROMPTS
+2 prompts, about 1.0 minutes of speech
+==============================================================================
+Source: Original (this project). Licence: CC0 1.0 (original text written for this project).
+Do not read the prompts aloud. Read each prompt silently, think for a few seconds, then speak
+freely in your own words for the stated time. There are no right answers. Pauses, 'um', and
+laughter are fine. Never share private details such as addresses, passwords, or full names.
+
+[EV-UNS-01] Speak for about 30 seconds. Suggested style: relaxed, descriptive.
+    Describe the room you are sitting in right now. What can you see, and what do you like or dislike about it?
+
+[EV-UNS-02] Speak for about 30 seconds. Suggested style: friendly.
+    What was the best thing you ate this week? Say where you had it and why you liked it.
+
+
+==============================================================================
+END OF EVALUATION SCRIPT.
+==============================================================================

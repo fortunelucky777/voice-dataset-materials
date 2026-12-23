@@ -1,0 +1,879 @@
+==============================================================================
+COMPLETE TRAINING SCRIPT - ENGLISH VOICE DATASET FOR RVC
+==============================================================================
+Total: 733 prompts, 7100 scripted words, about 60.7 minutes of speech.
+Plan about 90 minutes for the session, including breaks and repeated sentences.
+
+BEFORE YOU START
+- Record only if you have given your written permission (see recording_instructions.md).
+- Use a quiet room. Turn off fans, phones, and notifications.
+- Record WAV, mono, 48 kHz, 16-bit or 24-bit.
+- Keep the same distance from the microphone (about 15 to 20 cm) for the whole session.
+- Do a 10-second test recording and listen to it before you begin.
+
+HOW TO READ
+- Read only the sentence text. Do not read the IDs in [square brackets].
+- Words in (round brackets) are style hints. Do not read them aloud.
+- Read at your normal pace, in your natural voice and accent.
+- Leave about one second of silence between sentences.
+- If you make a mistake, pause, then read the whole sentence again.
+- Take a short break and drink water at every BREAK line.
+
+SESSION PLAN
+  Part 1: CMU ARCTIC sentences - about 20.0 min
+  Part 2: Phonetically balanced sentences (original; replaces Harvard Sentences) - about 10.0 min
+  Part 3: Conversational sentences (Tatoeba CC0 + original supplement) - about 15.7 min
+  Part 4: Continuous narration and dialogue - about 5.0 min
+  Part 5: Unscripted conversational prompts - about 10.0 min
+
+==============================================================================
+PART 1: CMU ARCTIC SENTENCES
+314 sentences, 2806 words, about 20.0 minutes at 140 words per minute
+==============================================================================
+Source: CMU ARCTIC prompt list (festvox.org). Licence: Public domain text; CMU ARCTIC prompt list (c) 2003 Carnegie Mellon University, free-use licence.
+These sentences come from old books. Some are questions printed without a question mark.
+Read each one as a plain, clear sentence.
+
+[TR-ARC-001] The eastern heavens were equally spectacular.
+[TR-ARC-002] He had comparatively no advantages at first.
+[TR-ARC-003] The fourth and fifth days passed without any developments.
+[TR-ARC-004] His immaculate appearance was gone.
+[TR-ARC-005] Their love burned with increasing brightness.
+[TR-ARC-006] Hardly were our plans made public before we were met by powerful opposition.
+[TR-ARC-007] Violent life and athletic sports had never appealed to me.
+[TR-ARC-008] But already he had composed himself.
+[TR-ARC-009] I came for information more out of curiosity than anything else.
+[TR-ARC-010] They have won popular sentiment through the newspapers.
+[TR-ARC-011] The singing voice approached rapidly.
+[TR-ARC-012] To my surprise he began to show actual enthusiasm in my favor.
+[TR-ARC-013] His abnormal power of vision made abstractions take on concrete form.
+[TR-ARC-014] Its diameter was not more than two hundred yards.
+[TR-ARC-015] I just do appreciate it without being able to express my feelings.
+[TR-ARC-016] Violation of this law was made a high misdemeanor and punished accordingly.
+[TR-ARC-017] I'll go over tomorrow afternoon.
+[TR-ARC-018] Something about it seemed to fascinate him, to challenge his presence.
+[TR-ARC-019] We are both children together.
+[TR-ARC-020] So far as flags were concerned, they were beyond all jurisdiction.
+[TR-ARC-021] Clubs and balls and cities grew to be only memories.
+[TR-ARC-022] Halfway around the track one donkey got into an argument with its rider.
+[TR-ARC-023] A wildly exciting time was his during the week preceding Thursday the eighteenth.
+[TR-ARC-024] The temperature dropped to fifty below zero and remained there the whole trip.
+[TR-ARC-025] By that answer my professional medical prestige stood or fell.
+[TR-ARC-026] Enters now the psychology of the situation.
+[TR-ARC-027] There was something pathetic in the girl's attitude now.
+[TR-ARC-028] He gave no reason, but his motive was obvious enough.
+[TR-ARC-029] Philip did not pursue the subject.
+[TR-ARC-030] This also became part of the daily schedule.
+[TR-ARC-031] But here amongst ourselves let us speak out.
+[TR-ARC-032] The moon had already begun its westward decline.
+[TR-ARC-033] I forgot how easily I had taught myself from the printed page.
+[TR-ARC-034] I'd sooner have my chips back.
+[TR-ARC-035] There followed a roar that shook the earth.
+[TR-ARC-036] You were making them talk shop, Ruth charged him.
+[TR-ARC-037] The girl faced him, her eyes shining with sudden fear.
+[TR-ARC-038] And this was their sole conversation throughout the meal.
+[TR-ARC-039] It was my reports from the north which chiefly induced people to buy.
+[TR-ARC-040] One great drawback to farming in California is our long dry summer.
+[TR-ARC-041] It lived in perpetual apprehension of that quarter of the compass.
+[TR-ARC-042] Tomorrow I'm going after that bear, he said.
+[TR-ARC-043] They had no fixed values, to be altered by adjectives and adverbs.
+[TR-ARC-044] These rumors may even originate with us.
+[TR-ARC-045] It would help to tide me along until I got steady employment.
+[TR-ARC-046] If you only could know how I thank you.
+[TR-ARC-047] I also understand that similar branch organizations have made their appearance in Europe.
+[TR-ARC-048] Fresh meat they failed to obtain.
+[TR-ARC-049] The life there was healthful and athletic, but too juvenile.
+[TR-ARC-050] You live on an income which your father earned.
+[TR-ARC-051] He was pressing beyond the limits of his vocabulary.
+[TR-ARC-052] He went down in midstream, searching the shadows of both shores.
+[TR-ARC-053] Now animals do not like mockery.
+[TR-ARC-054] They were artists, not biologists.
+[TR-ARC-055] They only had a little thirty thousand dollar fire.
+[TR-ARC-056] I was still weak from my prolonged immersion.
+[TR-ARC-057] But life's worth more than cash, she argued.
+[TR-ARC-058] Ah, we were very close together in that moment.
+[TR-ARC-059] Points of view, new ideas, life.
+[TR-ARC-060] So we have to fit the boat throughout with oil lamps as well.
+[TR-ARC-061] This one hope was destroyed as quickly as it was born.
+[TR-ARC-062] He read his fragments aloud.
+[TR-ARC-063] Sometimes her dreams were filled with visions.
+[TR-ARC-064] I'm playing a single hand in what looks like a losing game.
+[TR-ARC-065] Any average young fellow can teach himself in a week.
+[TR-ARC-066] Yet, behind them there was another and more powerful motive.
+[TR-ARC-067] We don't see ourselves as foolish.
+[TR-ARC-068] In a flash Philip followed its direction.
+[TR-ARC-069] They are coming ashore, whoever they are.
+[TR-ARC-070] The farmer works the soil and produces grain.
+[TR-ARC-071] With these arguments he convinced himself that he should go on alone.
+[TR-ARC-072] Her mouth opened, but instead of speaking she drew a long sigh.
+[TR-ARC-073] They edged nearer, and stood shoulder to shoulder facing their world.
+[TR-ARC-074] The awe of man rushed over him again.
+[TR-ARC-075] He heard a sound which brought him quickly into consciousness of day.
+[TR-ARC-076] And now put yourself in my place for a moment.
+[TR-ARC-077] She was even more beautiful than when I saw her, before.
+[TR-ARC-078] Very few people knew of the existence of this law.
+[TR-ARC-079] The boy hesitated, then mastered his temper.
+[TR-ARC-080] So unexpected was my charge that I knocked him off his feet.
+[TR-ARC-081] He cried in such genuine dismay that she broke into hearty laughter.
+[TR-ARC-082] The voyage was our idea of a good time.
+[TR-ARC-083] We'll have to watch our chances.
+[TR-ARC-084] Take my advice and accept the vacation.
+[TR-ARC-085] Two years ago I gave up civilization for this.
+[TR-ARC-086] It is very plausible to such people, a most convincing hypothesis.
+[TR-ARC-087] After all, the picture was only a resemblance.
+[TR-ARC-088] I can't go elsewhere, by your own account.
+[TR-ARC-089] Philip dropped back into his chair.
+[TR-ARC-090] Everything was working smoothly, better than I had expected.
+[TR-ARC-091] A little before dawn of the day following, the fire relief came.
+[TR-ARC-092] You must sleep, he urged.
+[TR-ARC-093] But he no longer cared quite so much for that form of diversion.
+[TR-ARC-094] We saw your light, and thought you wouldn't mind a call.
+[TR-ARC-095] He lifted his eyes, and a strange cry burst from his lips.
+[TR-ARC-096] A flying arrow passed between us.
+[TR-ARC-097] She added, with genuine sympathy in her face and voice.
+[TR-ARC-098] Their supply of grub was gone.
+[TR-ARC-099] One by one the boys were captured.
+[TR-ARC-100] Illuminating oil was becoming all profit.
+[TR-ARC-101] He told himself that as he washed himself and groomed his disheveled clothes.
+[TR-ARC-102] There is that magnificent Bob, eating his head off in the stable.
+[TR-ARC-103] Seventeen, no, eighteen days ago.
+[TR-ARC-104] His reward should have been peace and repose.
+[TR-ARC-105] Philip began to feel that he had foolishly overestimated his strength.
+[TR-ARC-106] I learned it myself in English ships.
+[TR-ARC-107] Each improvement makes the value of everything else pump up.
+[TR-ARC-108] Surely I will excuse you, she cried.
+[TR-ARC-109] Down there the earth was already swelling with life.
+[TR-ARC-110] But there came no promise from the bow of the canoe.
+[TR-ARC-111] It took him half an hour to reach the edge of it.
+[TR-ARC-112] Whoever lived on the ranch did that.
+[TR-ARC-113] Youth had come back to her, freed from the yoke of oppression.
+[TR-ARC-114] Straight out they swam, their heads growing smaller and smaller.
+[TR-ARC-115] They must have been swept away by the chaotic currents.
+[TR-ARC-116] Their forces were already moving into the north country.
+[TR-ARC-117] You have all the advantage.
+[TR-ARC-118] Both Johnny and his mother shuffled their feet as they walked.
+[TR-ARC-119] He deluged me, overwhelmed me with argument.
+[TR-ARC-120] From the source of light a harsh voice said.
+[TR-ARC-121] I lost my balance and pitched head foremost into the ooze.
+[TR-ARC-122] Just the same I'd sooner be myself than have book indigestion.
+[TR-ARC-123] Philip made no effort to follow.
+[TR-ARC-124] You don't catch me at any such foolishness.
+[TR-ARC-125] I suppose you wonder why she is coming up here.
+[TR-ARC-126] O'Brien had been a clean living young man with ideals.
+[TR-ARC-127] He began to follow the footprints of the dog.
+[TR-ARC-128] And their chief virtue lies in that they will never wear out.
+[TR-ARC-129] In her haste to get away she had forgotten these things.
+[TR-ARC-130] Then he stepped back with a low cry of pleasure.
+[TR-ARC-131] He drank of the water cautiously.
+[TR-ARC-132] The emotion which she had suppressed burst forth now in a choking sob.
+[TR-ARC-133] Only, it is so wonderful, so almost impossible to believe.
+[TR-ARC-134] You, you would not keep the truth from me.
+[TR-ARC-135] For such countries nothing remained but reorganization.
+[TR-ARC-136] Only the chance sound had led him to observe them.
+[TR-ARC-137] It seemed the ordained order of things that dogs should work.
+[TR-ARC-138] We must give ourselves and not our money alone.
+[TR-ARC-139] This is my fifth voyage.
+[TR-ARC-140] But there was something even more startling than this resemblance.
+[TR-ARC-141] It was a curious coincidence.
+[TR-ARC-142] We could throw stones with our feet.
+[TR-ARC-143] Together they ate the rabbit.
+[TR-ARC-144] I was about to do this when cooler judgment prevailed.
+[TR-ARC-145] She obeyed, shrinking back with the baby in her arms.
+[TR-ARC-146] They were three hundred yards apart.
+[TR-ARC-147] I never allow what can't be changed to annoy me.
+[TR-ARC-148] Daylight found himself charmed and made curious by the little man.
+[TR-ARC-149] King took every advantage he knew.
+[TR-ARC-150] The boy threw back his head with pride.
+[TR-ARC-151] I should like to engage just for one whole life in that.
+[TR-ARC-152] He moved his position, and the illusion was gone.
+[TR-ARC-153] I graduated last of my class.
+[TR-ARC-154] That's why its boundaries are all gouged and jagged.
+[TR-ARC-155] Joan cried, with shining eyes.
+[TR-ARC-156] They ran the canoe in and climbed the high earth bank.
+[TR-ARC-157] You were going to leave after you saw me on the rock.
+
+----- BREAK: rest for one or two minutes, drink some water -----
+
+[TR-ARC-158] Very early in my life, I separated from my mother.
+[TR-ARC-159] The questions may have come vaguely in his mind.
+[TR-ARC-160] But it contributed to the smash.
+[TR-ARC-161] These quick little joys of hers were sources of joy to him.
+[TR-ARC-162] My age, in years, is twenty two.
+[TR-ARC-163] Those are my oysters, he said at last.
+[TR-ARC-164] And you always want to see it in the superlative degree.
+[TR-ARC-165] The night was calm and snowy.
+[TR-ARC-166] He looked like one who had passed through an uncomfortable hour or two.
+[TR-ARC-167] They are his tongue, by which he makes his knowledge articulate.
+[TR-ARC-168] Like a flash he launched himself into the feathered mass of the owl.
+[TR-ARC-169] That is what distinguishes all of us from the lower animals.
+[TR-ARC-170] As I say, he had tapped the message very rapidly.
+[TR-ARC-171] We were now good friends.
+[TR-ARC-172] Yield yourself to the waters that are ripping and tearing at you.
+[TR-ARC-173] Without them he could not run his empire.
+[TR-ARC-174] The added weight had a velocity of fifteen miles per hour.
+[TR-ARC-175] He saw all men in the business game doing this.
+[TR-ARC-176] Crickets began to chirp, and more geese and ducks flew overhead.
+[TR-ARC-177] Nowhere did the raw earth appear.
+[TR-ARC-178] Wash your hands of me.
+[TR-ARC-179] There was one difficulty, however.
+[TR-ARC-180] We are cooking on the coal stove and on the oil burners.
+[TR-ARC-181] But a strange thing happened.
+[TR-ARC-182] He had proved it today, with his amateurish and sophomoric productions.
+[TR-ARC-183] He had peeled off his shirt and was wildly waving it.
+[TR-ARC-184] Eggshell is not good to eat.
+[TR-ARC-185] This was when the explosion occurred.
+[TR-ARC-186] I pulled, suddenly, with all my might.
+[TR-ARC-187] So cheer up, and give us your paw.
+[TR-ARC-188] For the twentieth time that evening the two men shook hands.
+[TR-ARC-189] The journey was continued at dawn.
+[TR-ARC-190] I have to be careful of them, as they tear very easily.
+[TR-ARC-191] There is more behind this than a mere university ideal.
+[TR-ARC-192] The flush was gone from her face.
+[TR-ARC-193] See the length of the body and that elongated neck.
+[TR-ARC-194] Oh, it's just a novel, a love story.
+[TR-ARC-195] A big canvas tent was the first thing to come within his vision.
+[TR-ARC-196] Burnt out like the crater of a volcano.
+[TR-ARC-197] You see, we were teaching ourselves.
+[TR-ARC-198] Thirty pounds, said the captain with finality.
+[TR-ARC-199] They ought to pass here some time today.
+[TR-ARC-200] Such things had occurred before, he told Philip.
+[TR-ARC-201] You were looking squeamish this afternoon, he began.
+[TR-ARC-202] They are big trees and require plenty of room.
+[TR-ARC-203] Exciting times are the lot of the fish patrol.
+[TR-ARC-204] I, I beg pardon, he drawled.
+[TR-ARC-205] Bill lingered, contemplating his work with artistic appreciation.
+[TR-ARC-206] There has been a change, she interrupted him.
+[TR-ARC-207] We would not spend another such night.
+[TR-ARC-208] But it won't continue, she said with easy confidence.
+[TR-ARC-209] It was like the beating of hoofs.
+[TR-ARC-210] On the far corner of the compound fence a hawk brooded.
+[TR-ARC-211] Here he got a fresh thrill.
+[TR-ARC-212] I was in New York when the crash came.
+[TR-ARC-213] I never saw anything like her in my life.
+[TR-ARC-214] He was an athlete and a giant.
+[TR-ARC-215] Unconsciously, our yells and exclamations yielded to this rhythm.
+[TR-ARC-216] Beyond refusing to sell us food, they left us to ourselves.
+[TR-ARC-217] The history of the eighteenth century is written, Ernest prompted.
+[TR-ARC-218] He drew in a deep breath as he looked at them.
+[TR-ARC-219] Her words sent a strange chill through Philip.
+[TR-ARC-220] There was nothing for us but the wide raw ocean.
+[TR-ARC-221] And after the bath a shave would not be bad.
+[TR-ARC-222] I want to know how all this is possible.
+[TR-ARC-223] Meanwhile I'll go out to breathe a spell.
+[TR-ARC-224] Ah, it is growing dark and darker.
+[TR-ARC-225] About him, everywhere, were the evidences of luxury and of age.
+[TR-ARC-226] In that case he could not miss them, if he used caution.
+[TR-ARC-227] The date was nearly eighteen years old.
+[TR-ARC-228] He is too keenly intelligent, too sharply sensitive, successfully to endure.
+[TR-ARC-229] And there was a dog that barked.
+[TR-ARC-230] But I did not enjoy it long.
+[TR-ARC-231] He placed his paw on one, and its movements were accelerated.
+[TR-ARC-232] He saw only the effect in a general, sketchy way.
+[TR-ARC-233] And so early in the voyage, too.
+[TR-ARC-234] A sinewy hand, dripping with water, was clutching the rail.
+[TR-ARC-235] By virtue of that power we shall remain in power.
+[TR-ARC-236] I am sure it must have been some adventure.
+[TR-ARC-237] Nor would it thaw out his hands and feet.
+[TR-ARC-238] She saw the answer in his face.
+[TR-ARC-239] It will break our hearts and our backs to hoist anchor by hand.
+[TR-ARC-240] Your price, my son, is just about thirty per week.
+[TR-ARC-241] You read the quotations in today's paper.
+[TR-ARC-242] Her beautiful hair was done up in shining coils.
+[TR-ARC-243] And now behold the perversity of things.
+[TR-ARC-244] The boy at the wheel lost his head.
+[TR-ARC-245] She nodded, and her eyes grew soft and moist.
+[TR-ARC-246] A cry of joy burst from Philip's lips.
+[TR-ARC-247] We have plenty of capital ourselves, and yet we want more.
+[TR-ARC-248] I don't know why you're here at all.
+[TR-ARC-249] The butchers and meat cutters refused to handle meat destined for unfair restaurants.
+[TR-ARC-250] Take away their foreman and they wouldn't be worth their grub.
+[TR-ARC-251] Now you're coming down to business, Phil, he exclaimed.
+[TR-ARC-252] And twenty men could hold it with spears and arrows.
+[TR-ARC-253] He moved away as quietly as he had come.
+[TR-ARC-254] I can't argue with you, and you know that.
+[TR-ARC-255] She was trying to pass the apron string around him.
+[TR-ARC-256] His infernal chattering worries me even now as I think of it.
+[TR-ARC-257] Tomorrow it will be strong enough for you to stand upon.
+[TR-ARC-258] Here the explosion of mirth drowned him out.
+[TR-ARC-259] I had forgotten their existence.
+[TR-ARC-260] Quick was the disappointment in his face, yet smiling was the acquiescence.
+[TR-ARC-261] Then you can arrange yourself comfortably among these robes in the bow.
+[TR-ARC-262] Suppose you saw me at work through the window.
+[TR-ARC-263] And the air was growing chilly.
+[TR-ARC-264] I like to speculate upon the glorious future of man.
+[TR-ARC-265] I cannot follow you, she said.
+[TR-ARC-266] To my dearest and always appreciated friend, I submit myself.
+[TR-ARC-267] Each day she became a more vital part of him.
+[TR-ARC-268] This sound did not disturb the hush and awe of the place.
+[TR-ARC-269] Man could not conquer them.
+[TR-ARC-270] They look as though he had been drumming a piano all his life.
+[TR-ARC-271] Shorty turned to their employers.
+[TR-ARC-272] In a way he is my protege.
+[TR-ARC-273] Your father's fifth command, he nodded.
+[TR-ARC-274] For a time the exciting thrill of his adventure was gone.
+[TR-ARC-275] Her achievements with cocoanuts were a revelation.
+[TR-ARC-276] He was sure, now, of but few things.
+[TR-ARC-277] As to how she dressed, he had no ideas at all.
+[TR-ARC-278] He spat it out like so much venom.
+[TR-ARC-279] His outstretched arm dropped to his side, and he paused.
+[TR-ARC-280] Now our figuring was all right.
+[TR-ARC-281] Swiftly his eyes measured the situation.
+[TR-ARC-282] Fresh cases, still able to walk, they clustered about the spokesman.
+[TR-ARC-283] The ship should be in within a week or ten days.
+[TR-ARC-284] But he reconciled himself to it by an act of faith.
+[TR-ARC-285] Pebbles and dirt flew along with hair and fur.
+[TR-ARC-286] Nevertheless we found ourselves once more in the high seat of abundance.
+[TR-ARC-287] And yet if she came he had no words to say.
+[TR-ARC-288] There's not an iota of truth in it.
+[TR-ARC-289] And each year something happened, and I did not go.
+[TR-ARC-290] For a full minute he crouched and listened.
+[TR-ARC-291] From now on we're pals.
+[TR-ARC-292] Now run along, and tell them to hurry.
+[TR-ARC-293] But Martin smiled a superior smile.
+[TR-ARC-294] Suddenly his fingers closed tightly over the handkerchief.
+[TR-ARC-295] We never made another migration.
+[TR-ARC-296] The weeks had gone by, and no overt acts had been attempted.
+[TR-ARC-297] I saw it when she rolled.
+[TR-ARC-298] Yes, sir, he answered, with cheerful alacrity.
+[TR-ARC-299] The issue was not in doubt.
+[TR-ARC-300] The creative joy, I murmured.
+[TR-ARC-301] Jerry was so secure in his nook that he did not roll away.
+[TR-ARC-302] Her gray eyes were flashing, and her lips were quivering.
+[TR-ARC-303] They do not know the length of time of incubation.
+[TR-ARC-304] There were stir and bustle, new faces, and fresh facts.
+[TR-ARC-305] To these he gave castor oil.
+[TR-ARC-306] He caught himself with a jerk.
+[TR-ARC-307] He knew what taboos he was violating.
+[TR-ARC-308] I followed the line of the proposed railroad, looking for chances.
+[TR-ARC-309] A burst of laughter was his reward.
+[TR-ARC-310] Let us talk it over and find a way out.
+[TR-ARC-311] Below him the shadow was broken into a pool of rippling starlight.
+[TR-ARC-312] It is growing, every day, every hour.
+[TR-ARC-313] The time was considered auspicious.
+[TR-ARC-314] New idea, he volunteered, brand new idea.
+
+----- BREAK: rest for one or two minutes, drink some water -----
+
+==============================================================================
+PART 2: PHONETICALLY BALANCED SENTENCES (ORIGINAL; REPLACES HARVARD SENTENCES)
+164 sentences, 1403 words, about 10.0 minutes at 140 words per minute
+==============================================================================
+Source: Original (this project). Licence: CC0 1.0 (original text written for this project).
+These short sentences were written for this dataset in the style of the Harvard Sentences.
+They replace the Harvard Sentences, which have no clear licence (see sources.md).
+Read them clearly and evenly.
+
+[TR-PHB-001] The chef chopped fresh chives for the cheese sauce.
+[TR-PHB-002] A thin layer of frost covered the garden path.
+[TR-PHB-003] Hang the wet towels on the line to dry.
+[TR-PHB-004] The young judge enjoyed a quiet lunch by the river.
+[TR-PHB-005] Three gray geese flew low over the marsh.
+[TR-PHB-006] The old clock in the hall chimes every hour.
+[TR-PHB-007] Bright yellow leaves drifted down the narrow stream.
+[TR-PHB-008] She measured the cloth twice before cutting it.
+[TR-PHB-009] Push the heavy box under the wooden bench.
+[TR-PHB-010] The baker pulled warm loaves out of the oven.
+[TR-PHB-011] Thick fog rolled in from the bay at dawn.
+[TR-PHB-012] The puppy chewed a hole in my left shoe.
+[TR-PHB-013] Keep the spare keys in the top drawer.
+[TR-PHB-014] The orange juice tasted sharp and sweet.
+[TR-PHB-015] Smooth stones lined the edge of the pond.
+[TR-PHB-016] The choir sang a joyful tune at noon.
+[TR-PHB-017] Wash the brushes before the paint dries.
+[TR-PHB-018] A flock of sheep grazed on the steep hill.
+[TR-PHB-019] The treasure map was hidden behind the bookshelf.
+[TR-PHB-020] Fresh bread and butter make a simple lunch.
+[TR-PHB-021] Slide the thin card through the narrow slot.
+[TR-PHB-022] The girl with the purple scarf waved goodbye.
+[TR-PHB-023] Rain tapped softly on the tin roof all night.
+[TR-PHB-024] The carpenter shaved the edge of the oak door.
+[TR-PHB-025] Choose the ripe peaches from the large basket.
+[TR-PHB-026] The teacher drew a large circle on the board.
+[TR-PHB-027] Both brothers share a room above the garage.
+[TR-PHB-028] The fox jumped over the fence and vanished.
+[TR-PHB-029] Fold the blanket and put it on the shelf.
+[TR-PHB-030] The vision of the valley stayed with her for years.
+[TR-PHB-031] The usual bus was late because of the snow.
+[TR-PHB-032] Watch the kettle so the water does not boil over.
+[TR-PHB-033] The path through the woods was muddy and dark.
+[TR-PHB-034] A brown moth circled the porch light.
+[TR-PHB-035] He bought a cheap watch at the village shop.
+[TR-PHB-036] Stack the clean plates beside the kitchen sink.
+[TR-PHB-037] The thirsty hikers shared the last of the water.
+[TR-PHB-038] Our neighbor grows huge pumpkins every autumn.
+[TR-PHB-039] The zipper on this jacket is stuck again.
+[TR-PHB-040] Check the oil before a long drive north.
+[TR-PHB-041] The noisy crowd enjoyed the royal parade.
+[TR-PHB-042] Leather gloves kept her fingers warm and dry.
+[TR-PHB-043] The ferry leaves the dock at half past five.
+[TR-PHB-044] Shake the rug outside to get rid of the dust.
+[TR-PHB-045] The author signed each book with a green pen.
+[TR-PHB-046] The beige curtains matched the rug in the lounge.
+[TR-PHB-047] Jump over the puddle or your socks will get soaked.
+[TR-PHB-048] The farmer fed the chickens just after sunrise.
+[TR-PHB-049] Thunder shook the windows of the old cottage.
+[TR-PHB-050] The lazy cat stretched out in a patch of sun.
+[TR-PHB-051] The bridge was closed for repairs until July.
+[TR-PHB-052] A jar of honey sat on the breakfast table.
+[TR-PHB-053] The athlete took a deep breath before the jump.
+[TR-PHB-054] Dry the dishes with the striped cloth.
+[TR-PHB-055] The voyage across the ocean took nineteen days.
+[TR-PHB-056] The mechanic checked the brakes and changed a tire.
+[TR-PHB-057] Bring a warm coat, for the nights are cold.
+[TR-PHB-058] The road forks just beyond the third oak tree.
+[TR-PHB-059] Fresh snow crunched under their heavy boots.
+[TR-PHB-060] The child gave the smooth shell to her father.
+[TR-PHB-061] Cut the string and open the brown parcel.
+[TR-PHB-062] The owl watched the field from a high branch.
+[TR-PHB-063] A thick rope held the boat against the pier.
+[TR-PHB-064] The pilot thanked the crew after a smooth landing.
+[TR-PHB-065] Sugar and spice give the cake its rich flavor.
+[TR-PHB-066] The final choice surprised the whole village.
+[TR-PHB-067] Wild roses grew along the crumbling stone wall.
+[TR-PHB-068] The plumber found a leak beneath the bathroom floor.
+[TR-PHB-069] Mix the flour with milk until the batter is smooth.
+[TR-PHB-070] A pair of ducks paddled across the quiet lake.
+[TR-PHB-071] He hung his cap on a hook by the door.
+[TR-PHB-072] Turn left at the bank and walk two blocks.
+[TR-PHB-073] The fishing boats came home with the evening tide.
+[TR-PHB-074] Cheerful voices drifted up from the street below.
+[TR-PHB-075] The squirrel buried an acorn beneath the hedge.
+[TR-PHB-076] The lighthouse flashed its beam through the mist.
+[TR-PHB-077] Young children learn quickly through play.
+[TR-PHB-078] The tailor stitched a patch on the worn sleeve.
+[TR-PHB-079] Please shut the gate so the goats stay inside.
+[TR-PHB-080] A bowl of cherries sat beside the cash register.
+[TR-PHB-081] Each student chose a topic for the short speech.
+[TR-PHB-082] The yogurt was thick, cold, and slightly sour.
+[TR-PHB-083] Tie the boat to the post with a strong knot.
+[TR-PHB-084] The explosion of color at sunset amazed the tourists.
+[TR-PHB-085] Heavy trucks rumbled over the wooden bridge.
+[TR-PHB-086] Grab a chair and join us by the fire.
+[TR-PHB-087] The shepherd whistled, and the dog ran back at once.
+[TR-PHB-088] Purple grapes hung in bunches from the vine.
+[TR-PHB-089] The lane was too narrow for the wide cart.
+[TR-PHB-090] Jill packed cheese, crackers, and a jug of water.
+[TR-PHB-091] The moon rose above the roofs of the sleeping town.
+[TR-PHB-092] A gentle voice read the story to the class.
+[TR-PHB-093] The measure of good soil is how well the plants grow.
+[TR-PHB-094] Thick wool socks are best for winter hikes.
+[TR-PHB-095] The goalkeeper caught the ball with both hands.
+[TR-PHB-096] The clown juggled five oranges without dropping one.
+[TR-PHB-097] Mother's birthday falls on the fourth of June.
+[TR-PHB-098] The shallow pool was perfect for young swimmers.
+[TR-PHB-099] The scent of pine filled the mountain cabin.
+[TR-PHB-100] Park the truck beside the red barn.
+[TR-PHB-101] A long queue formed outside the new bakery.
+[TR-PHB-102] The thermometer showed eighty degrees by noon.
+[TR-PHB-103] Hold the ladder steady while I climb.
+[TR-PHB-104] The tourists took pictures of the huge waterfall.
+[TR-PHB-105] Oil the hinge so the gate stops squeaking.
+[TR-PHB-106] Either road will lead you to the beach.
+[TR-PHB-107] The frog leaped off the log with a splash.
+[TR-PHB-108] Rinse the spinach well and chop it fine.
+[TR-PHB-109] The casual visitor rarely finds the hidden garden.
+[TR-PHB-110] Our team scored twice in the final minute.
+[TR-PHB-111] Ask the clerk for change before you board the bus.
+[TR-PHB-112] A row of shiny coins lay on the counter.
+[TR-PHB-113] The toddler laughed at the bouncing rubber ball.
+[TR-PHB-114] Peel the potatoes and boil them until soft.
+[TR-PHB-115] The trail beside the canal is good for cycling.
+[TR-PHB-116] The speaker's voice was rough after the long lecture.
+[TR-PHB-117] Bring your own mug to the morning meeting.
+[TR-PHB-118] The southern coast enjoys mild weather all year.
+[TR-PHB-119] A square of chocolate melted in his pocket.
+[TR-PHB-120] The jeweler polished the ring until it shone.
+[TR-PHB-121] The huge oak gave shade to the whole yard.
+[TR-PHB-122] Thin slices of ham went into each sandwich.
+[TR-PHB-123] The rooster crowed long before the sun came up.
+[TR-PHB-124] Lock the shed and hang the key on the nail.
+[TR-PHB-125] The pleasure of a warm bath is hard to beat.
+[TR-PHB-126] The mayor opened the new library with a short speech.
+[TR-PHB-127] Use the side door, since the front step is wet.
+[TR-PHB-128] The kite rose higher with each gust of wind.
+[TR-PHB-129] Fresh herbs give the stew a lively taste.
+[TR-PHB-130] The joiner chose smooth birch for the toy chest.
+[TR-PHB-131] The shoes by the door are covered in mud.
+[TR-PHB-132] Throw the ball back over the hedge, please.
+[TR-PHB-133] The quiz had twenty questions about world geography.
+[TR-PHB-134] Fog hid the top half of the tall tower.
+[TR-PHB-135] The goat chewed through the rope and wandered off.
+[TR-PHB-136] The vase of tulips brightened the dull hallway.
+[TR-PHB-137] Each morning the postman whistles the same tune.
+[TR-PHB-138] The yacht's white sails shone in the morning light.
+[TR-PHB-139] Chill the dough for an hour before you roll it.
+[TR-PHB-140] The usual route was blocked by a fallen branch.
+[TR-PHB-141] The dentist showed the boy how to brush well.
+[TR-PHB-142] Join the two wires and wrap them with tape.
+[TR-PHB-143] The cabin's roof was green with thick moss.
+[TR-PHB-144] Hot chocolate warmed us after the long sleigh ride.
+[TR-PHB-145] The panel awarded first prize to the youngest painter.
+[TR-PHB-146] The thrush sang from the top of the hedge.
+[TR-PHB-147] Bees buzzed around the jar of peach jam.
+[TR-PHB-148] The center of the storm shifted further east.
+[TR-PHB-149] Scrub the pan until the burnt edges are gone.
+[TR-PHB-150] The oyster farm lies just beyond the point.
+[TR-PHB-151] The puzzle had a piece missing from the corner.
+[TR-PHB-152] Look both ways before you cross the road.
+[TR-PHB-153] The echo of his footsteps filled the tunnel.
+[TR-PHB-154] Juicy plums weighed down the slender branches.
+[TR-PHB-155] The stall on the corner sells fresh fish on Fridays.
+[TR-PHB-156] The coach praised the team for their effort.
+[TR-PHB-157] A soft cushion made the hard bench bearable.
+[TR-PHB-158] The engineer checked each joint of the steel frame.
+[TR-PHB-159] Water the ferns once the soil feels dry.
+[TR-PHB-160] The children built a fort out of cardboard boxes.
+[TR-PHB-161] The cashier counted the change twice to be sure.
+[TR-PHB-162] A thin thread of smoke rose from the chimney.
+[TR-PHB-163] The loyal dog waited by the gate each evening.
+[TR-PHB-164] Store the cheese in a cool, dry place.
+
+----- BREAK: rest for one or two minutes, drink some water -----
+
+==============================================================================
+PART 3: CONVERSATIONAL SENTENCES (TATOEBA CC0 + ORIGINAL SUPPLEMENT)
+239 sentences, 2196 words, about 15.7 minutes at 140 words per minute
+==============================================================================
+Sources: Tatoeba (English, CC0 subset), licence CC0 1.0; plus original sentences, licence CC0 1.0 (original text written for this project).
+Read these as you would say them in a real conversation. Let questions sound like questions
+and let exclamations have energy.
+
+-- Everyday sentences --
+[TR-CNV-001] Things are slowly getting better, but we're quickly running out of time.
+[TR-CNV-002] I'll have a talk with Tom and ask him not to do that anymore.
+[TR-CNV-003] Tom always calls me by the wrong name, but I never correct him.
+[TR-CNV-004] Have computers done more good than harm?
+[TR-CNV-005] That's what I was telling Tom the other day at Mary's.
+[TR-CNV-006] I'll put your number in my phone and send you a text.
+[TR-CNV-007] My opinion changed as I saw and learned more.
+[TR-CNV-008] There's a robot after me.
+[TR-CNV-009] Can I ask you a few personal questions?
+[TR-CNV-010] It sounds like you guys have a healthy relationship.
+[TR-CNV-011] I had no idea how interesting sea stars were.
+[TR-CNV-012] I don't know who told you you're not worth it, but they were wrong.
+[TR-CNV-013] I still have such a long way to go!
+[TR-CNV-014] I didn't answer your question.
+[TR-CNV-015] Now you're speaking my language.
+[TR-CNV-016] Tom wouldn't really do something like that, would he?
+[TR-CNV-017] Give me one good reason why I should trust you.
+[TR-CNV-018] Your language learning goals may be different from mine.
+[TR-CNV-019] Can you believe that they're giving these out for free?
+[TR-CNV-020] I self-published my first book.
+[TR-CNV-021] That's a decision to be made by all of us together.
+[TR-CNV-022] If you had to describe yourself as an animal, which one would it be?
+[TR-CNV-023] To tell the truth, I've never actually met Tom.
+[TR-CNV-024] Did you run into Tom in the city yesterday?
+[TR-CNV-025] If you could go back in time, what year would you travel to?
+[TR-CNV-026] You weren't prepared for the questions we asked.
+[TR-CNV-027] Why is everyone always talking about Tom?
+[TR-CNV-028] If no one has told you they love you today, I love you.
+[TR-CNV-029] I don't have much confidence.
+[TR-CNV-030] I was just making conversation.
+[TR-CNV-031] What are the steps you need to take to get from here to there?
+[TR-CNV-032] I knew you would say that, which is exactly why I brought Tom.
+[TR-CNV-033] I didn't look, because I was afraid of what I might see.
+[TR-CNV-034] Don't talk to me before I've had my coffee.
+[TR-CNV-035] Why does Tom have to make everything about him?
+[TR-CNV-036] This is the first time I've run into a situation like this.
+[TR-CNV-037] If something could change, what would you want it to be?
+[TR-CNV-038] When is your new book going to be published?
+[TR-CNV-039] Don't make me come down there!
+[TR-CNV-040] What you would not like for yourself, do not wish it for others.
+[TR-CNV-041] Does this look like confidence?
+[TR-CNV-042] I'm going to have to ask you to get off my property.
+[TR-CNV-043] Make sure you save everything before you turn it off.
+[TR-CNV-044] I remember how it started.
+[TR-CNV-045] Do you think you could drive? I'm feeling tired.
+[TR-CNV-046] Follow your own path and let people talk.
+[TR-CNV-047] Unlike me, Tom has lived here his whole life.
+[TR-CNV-048] This was supposed to be our special day.
+[TR-CNV-049] What if my red is your yellow, and my yellow is your blue?
+[TR-CNV-050] If anyone finds out about this, we're in big trouble.
+[TR-CNV-051] I told him to stop, but he kept doing it.
+[TR-CNV-052] I love each and every one of you from the bottom of my heart.
+[TR-CNV-053] What does the situation look like for you right now?
+[TR-CNV-054] I wish I could learn every language in the world.
+[TR-CNV-055] You know, you could do more to help out around the house.
+[TR-CNV-056] I've decided to wait two more months before leaving.
+[TR-CNV-057] Just keep it or throw it away if you don't need it.
+[TR-CNV-058] I felt like I understood him, even though we didn't see eye to eye.
+[TR-CNV-059] Nobody asked for my opinion.
+[TR-CNV-060] I love sitting next to you and reading while you play games.
+[TR-CNV-061] I have three dollars left.
+[TR-CNV-062] I can see you put a lot of thought into this present.
+[TR-CNV-063] This isn't what I would choose to do on a Saturday night.
+[TR-CNV-064] It's the first time in my life I've felt so connected with someone.
+[TR-CNV-065] Please let service animals do their jobs.
+[TR-CNV-066] English is my second language.
+[TR-CNV-067] I can't pay attention to all those things at once.
+[TR-CNV-068] I'm almost done with training.
+[TR-CNV-069] What will you miss about your previous job?
+[TR-CNV-070] I've heard that word before, but I'm not sure what it means.
+[TR-CNV-071] I always raise my hand, but the teacher never calls on me.
+[TR-CNV-072] That's probably when I will be available during the week.
+[TR-CNV-073] Have you ever asked yourself why Tom might think such a thing?
+[TR-CNV-074] I haven't heard that one yet!
+[TR-CNV-075] My theory explains everything.
+[TR-CNV-076] You never signed the agreement.
+[TR-CNV-077] This is where the problem lies!
+[TR-CNV-078] That would make me feel better about where things are now.
+[TR-CNV-079] I'm sorry I forgot to call you back yesterday.
+[TR-CNV-080] What exactly is dark energy?
+[TR-CNV-081] Have you had a glass of water recently?
+[TR-CNV-082] Please give us a heads-up next time.
+[TR-CNV-083] We had to do one push-up for every minute we were late.
+[TR-CNV-084] If money was no object, what would you do all day?
+[TR-CNV-085] I've got very little energy.
+[TR-CNV-086] I got up early this morning, so I'm more tired than usual.
+[TR-CNV-087] Are you guys ready to order or do you still need a few minutes?
+[TR-CNV-088] What's your favorite family tradition?
+[TR-CNV-089] You've just made things harder for yourself.
+[TR-CNV-090] You wouldn't treat someone else like that, so don't do it to yourself.
+[TR-CNV-091] I do learn things, and I guess that's what's important.
+[TR-CNV-092] Why won't you let me figure it out myself for once?
+[TR-CNV-093] What can you even do about these problems?
+[TR-CNV-094] What is your favorite website?
+[TR-CNV-095] Are you trying to drive me out of business?
+[TR-CNV-096] Tom told me you were in charge around here.
+[TR-CNV-097] No one has ever said anything like that to me before.
+[TR-CNV-098] We should show our work.
+[TR-CNV-099] I'm willing to answer questions.
+[TR-CNV-100] It wasn't too cold when I took that picture.
+[TR-CNV-101] When are you guys going to watch the movie?
+[TR-CNV-102] So what's going on with that project you were working on?
+[TR-CNV-103] Is this the original version?
+[TR-CNV-104] Who could fill Tom's shoes?
+[TR-CNV-105] What do you like the most and least about working in this industry?
+[TR-CNV-106] Please tell Tom I'm going to be a few minutes late.
+[TR-CNV-107] If you could choose to do anything for a day, what would it be?
+[TR-CNV-108] Never do today what you can put off until tomorrow.
+[TR-CNV-109] I couldn't do any research because the internet was down.
+[TR-CNV-110] Put the books back where you found them.
+[TR-CNV-111] Thank you for making it clear exactly who you are.
+[TR-CNV-112] My mother loves football.
+[TR-CNV-113] You can probably read this without my help.
+[TR-CNV-114] Who was your favorite teacher in school and why?
+[TR-CNV-115] Is there any evidence to support that claim?
+[TR-CNV-116] We'll get through it together.
+[TR-CNV-117] You'll be stronger together.
+[TR-CNV-118] You just have to stay where you are!
+[TR-CNV-119] Consider the environment you've created.
+[TR-CNV-120] We aren't getting any younger.
+[TR-CNV-121] Who knows what the end of the day has in store for us?
+[TR-CNV-122] Did you guys think Tom was into heavy metal or something?
+[TR-CNV-123] Why is winter so much longer than every other season?
+[TR-CNV-124] Is your glass half full or half empty?
+[TR-CNV-125] No matter how many times I correct him, he keeps making the same mistake.
+[TR-CNV-126] I'm not actually from here.
+[TR-CNV-127] Cookie is named after a dog we once had.
+[TR-CNV-128] You didn't tell me you were going to be meeting with Tom today.
+[TR-CNV-129] I wonder why Tom explains things so much better than Mary.
+[TR-CNV-130] I know exactly what you're talking about, but I can't remember what it's called.
+[TR-CNV-131] Did Tom say anything about where he was going?
+[TR-CNV-132] It's the sort of thing I'm interested in, as you can probably tell.
+[TR-CNV-133] I failed the test because I didn't study hard enough.
+[TR-CNV-134] Tell me about a time you made a mistake.
+[TR-CNV-135] Other than that, I'm just putting one foot in front of the other.
+[TR-CNV-136] I'm going to need some help with the project.
+[TR-CNV-137] My voice does not sound like that!
+[TR-CNV-138] Please hold for an important message.
+[TR-CNV-139] Remember, this is top secret.
+[TR-CNV-140] I hope you won't go telling people my secret.
+[TR-CNV-141] Why am I always hungry?
+[TR-CNV-142] How would your best friend describe you?
+[TR-CNV-143] What was your biggest failure?
+[TR-CNV-144] Let's get started on that project.
+[TR-CNV-145] Please let me know if there is anything I can do to help.
+[TR-CNV-146] How do I talk to a human being about this?
+[TR-CNV-147] We'll go there when the leaves start changing color.
+[TR-CNV-148] I think in multiple languages.
+[TR-CNV-149] Thanks for doing your part.
+[TR-CNV-150] Could it be possible that you don't know the whole story?
+[TR-CNV-151] We have no hope of changing anything if we don't think change is possible.
+[TR-CNV-152] It's not my first time with this kind of weather.
+[TR-CNV-153] There's so much left to do with our lives.
+[TR-CNV-154] I've already seen people do that quite a few times before.
+[TR-CNV-155] I don't believe it for a minute!
+[TR-CNV-156] He's my long-lost brother.
+[TR-CNV-157] I asked if Tom could explain the rules of the game to us.
+[TR-CNV-158] All of that sounds great to me!
+[TR-CNV-159] We gave him the apple.
+[TR-CNV-160] We need to stop at the gas station and fill up.
+[TR-CNV-161] Together we can make voice recognition better for everyone.
+[TR-CNV-162] In that game you play a cat, just exploring the world.
+[TR-CNV-163] If you're not here within five minutes, the deal is off.
+[TR-CNV-164] I feel this way around the same time every year.
+[TR-CNV-165] You both did very well.
+[TR-CNV-166] I wish her a year of peace and happiness.
+[TR-CNV-167] It says something similar to what I was saying, except it goes further.
+[TR-CNV-168] What's something you wouldn't change about yourself?
+[TR-CNV-169] Why did you tell Tom you didn't know whether Mary was going?
+[TR-CNV-170] Do dogs and cats really not get along?
+[TR-CNV-171] Nobody knows my real name.
+[TR-CNV-172] I'm writing this from space.
+[TR-CNV-173] Are you saying that for any particular reason?
+[TR-CNV-174] What is your favorite game or sport to watch and play?
+[TR-CNV-175] I left my book here and now it's gone.
+[TR-CNV-176] Do you spend a lot of money on clothes?
+[TR-CNV-177] I used to work with Tom back at my old job.
+[TR-CNV-178] I mostly need conversation practice.
+[TR-CNV-179] How can you speak our secret language?
+[TR-CNV-180] Most of what I know, I know from what my parents told me.
+[TR-CNV-181] Don't try to be in two places at the same time.
+[TR-CNV-182] Did you enjoy the philosophy class?
+[TR-CNV-183] If you're right, this may be the most important thing we've ever discovered.
+[TR-CNV-184] I couldn't understand what they were saying because they were speaking a foreign language.
+[TR-CNV-185] There is no need to run!
+[TR-CNV-186] Write your name and phone number on the list.
+[TR-CNV-187] How long do you expect to work for this company?
+[TR-CNV-188] My phone was very expensive.
+[TR-CNV-189] What decade does this take place in?
+[TR-CNV-190] I saw them a few months before they got big.
+[TR-CNV-191] These kittens are so cute, I can't stand it!
+[TR-CNV-192] I've been called worse things by better people.
+[TR-CNV-193] You are beautiful and perfect.
+[TR-CNV-194] What could I do differently to get what I want out of life?
+[TR-CNV-195] Sorry, I need to be alone with my thoughts for a while.
+[TR-CNV-196] It began moving toward us.
+[TR-CNV-197] You're the best dog in the world!
+[TR-CNV-198] Does every black hole create a new universe?
+[TR-CNV-199] That's something I'll never understand.
+[TR-CNV-200] Who would you want to play you in a movie of your life?
+[TR-CNV-201] I have several jobs here.
+[TR-CNV-202] Describe your perfect company.
+[TR-CNV-203] All any of us can do is find our own purpose.
+[TR-CNV-204] We're about thirty minutes away.
+[TR-CNV-205] If that's true, why didn't you tell me sooner?
+[TR-CNV-206] What three things are most important to you in your job?
+[TR-CNV-237] We usually measure the garage before making any big decision.
+[TR-CNV-238] It was a pleasure to watch television in such a casual, leisurely way.
+[TR-CNV-239] The boy's voice was full of joy as he pointed at the noisy toy.
+
+-- Numbers, dates, and times --
+[TR-CNV-207] My phone number is five five five, zero one four two.
+[TR-CNV-208] The meeting starts at nine thirty on Tuesday morning.
+[TR-CNV-209] She was born on the twenty-first of March, nineteen ninety-eight.
+[TR-CNV-210] That comes to forty-seven dollars and sixty cents, please.
+[TR-CNV-211] Our flight leaves at a quarter past six on Friday, August the twelfth.
+[TR-CNV-212] Count with me: one, two, three, four, five, six, seven, eight, nine, ten.
+[TR-CNV-213] Roughly three thousand people came to the concert last weekend.
+[TR-CNV-214] It was minus fifteen degrees outside when we woke up.
+[TR-CNV-215] He finished the race in second place, just behind the champion.
+[TR-CNV-216] Is the appointment on Wednesday the thirtieth or Thursday the thirty-first?
+[TR-CNV-217] Two thirds of the class passed with a score above eighty percent.
+[TR-CNV-218] In January and February, the days here are short and cold.
+[TR-CNV-219] We moved into this house in October of two thousand and eleven.
+[TR-CNV-220] Take bus number sixteen and get off at the fourth stop.
+[TR-CNV-221] The recipe needs one and a half cups of flour and a pinch of salt.
+
+-- Expressive sentences (follow the style hint in round brackets) --
+[TR-CNV-222] (excited) Oh wow, I can't believe we actually won!
+[TR-CNV-223] (warm) Thank you so much; that really means a lot to me.
+[TR-CNV-224] (doubtful) Hmm, I'm not sure that's such a good idea.
+[TR-CNV-225] (surprised) Wait, what? Are you serious right now?
+[TR-CNV-226] (apologetic) Sorry about that; it was completely my fault.
+[TR-CNV-227] (urgent) Hurry up, or we're going to miss the train!
+[TR-CNV-228] (polite) Excuse me, could you tell me where the nearest pharmacy is?
+[TR-CNV-229] (calm) No worries, take your time; there's no rush at all.
+[TR-CNV-230] (annoyed) Ugh, I've been stuck in traffic for over an hour.
+[TR-CNV-231] (cheerful) Happy birthday! I hope you have a wonderful day.
+[TR-CNV-232] (amused) Long story short, we ended up laughing about the whole thing.
+[TR-CNV-233] (quiet) To be honest, I'm a little nervous about tomorrow.
+[TR-CNV-234] (announcer) Good morning, everyone, and welcome to the show!
+[TR-CNV-235] (whisper-soft) Shh, keep your voice down; the baby is sleeping.
+[TR-CNV-236] (relaxed) Well, better late than never, I suppose.
+
+----- BREAK: rest for one or two minutes, drink some water -----
+
+==============================================================================
+PART 4: CONTINUOUS NARRATION AND DIALOGUE
+6 passages, 695 words, about 5.0 minutes at 140 words per minute
+==============================================================================
+Source: Project Gutenberg eBook #48320, 'Adventures of Sherlock Holmes' by Arthur Conan Doyle. Licence: Public domain in the USA (first published 1892).
+Read this like an audiobook. Keep going through small slips. Change your voice a little for
+each speaker if that feels natural. The text is from 1892, so a few words are old-fashioned.
+Say them the way that feels natural to you. Examples: 'clew' is an old spelling of 'clue';
+a 'billycock' is a kind of hat; a 'commissionaire' is a uniformed doorman; 'jollification'
+means a party.
+
+[TR-NAR-01]
+I had called upon my friend Sherlock Holmes upon the second morning after Christmas, with the intention of wishing him the compliments of the season. He was lounging upon the sofa in a purple dressing-gown, a pipe-rack within his reach upon the right, and a pile of crumpled morning papers, evidently newly studied, near at hand. Beside the couch was a wooden chair, and on the angle of the back hung a very seedy and disreputable hard-felt hat, much the worse for wear, and cracked in several places. A lens and a forceps lying upon the seat of the chair suggested that the hat had been suspended in this manner for the purpose of examination.
+
+[TR-NAR-02]
+"You are engaged," said I; "perhaps I interrupt you."
+
+"Not at all. I am glad to have a friend with whom I can discuss my results. The matter is a perfectly trivial one" (he jerked his thumb in the direction of the old hat), "but there are points in connection with it which are not entirely devoid of interest and even of instruction."
+
+[TR-NAR-03]
+I seated myself in his arm-chair and warmed my hands before his crackling fire, for a sharp frost had set in, and the windows were thick with the ice crystals. "I suppose," I remarked, "that, homely as it looks, this thing has some deadly story linked on to it -- that it is the clew which will guide you in the solution of some mystery and the punishment of some crime."
+
+[TR-NAR-04]
+"No, no. No crime," said Sherlock Holmes, laughing. "Only one of those whimsical little incidents which will happen when you have four million human beings all jostling each other within the space of a few square miles. Amid the action and reaction of so dense a swarm of humanity, every possible combination of events may be expected to take place, and many a little problem will be presented which may be striking and bizarre without being criminal. We have already had experience of such."
+
+[TR-NAR-05]
+"So much so," I remarked, "that of the last six cases which I have added to my notes, three have been entirely free of any legal crime."
+
+"Precisely. You allude to my attempt to recover the Irene Adler papers, to the singular case of Miss Mary Sutherland, and to the adventure of the man with the twisted lip. Well, I have no doubt that this small matter will fall into the same innocent category. You know Peterson, the commissionaire?"
+
+[TR-NAR-06]
+"Yes."
+
+"It is to him that this trophy belongs."
+
+"It is his hat."
+
+"No, no; he found it. Its owner is unknown. I beg that you will look upon it, not as a battered billycock, but as an intellectual problem. And, first, as to how it came here. It arrived upon Christmas morning, in company with a good fat goose, which is, I have no doubt, roasting at this moment in front of Peterson's fire. The facts are these: about four o'clock on Christmas morning, Peterson, who, as you know, is a very honest fellow, was returning from some small jollification, and was making his way homeward down Tottenham Court Road. In front of him he saw, in the gaslight, a tallish man, walking with a slight stagger, and carrying a white goose slung over his shoulder. As he reached the corner of Goodge Street, a row broke out between this stranger and a little knot of roughs. One of the latter knocked off the man's hat, on which he raised his stick to defend himself, and, swinging it over his head, smashed the shop window behind him. Peterson had rushed forward to protect the stranger from his assailants; but the man, shocked at having broken the window, and seeing an official-looking person in uniform rushing towards him, dropped his goose, took to his heels, and vanished amid the labyrinth of small streets which lie at the back of Tottenham Court Road. The roughs had also fled at the appearance of Peterson, so that he was left in possession of the field of battle, and also of the spoils of victory in the shape of this battered hat and a most unimpeachable Christmas goose."
+
+
+----- BREAK: rest for one or two minutes, drink some water -----
+
+==============================================================================
+PART 5: UNSCRIPTED CONVERSATIONAL PROMPTS
+10 prompts, about 10.0 minutes of speech
+==============================================================================
+Source: Original (this project). Licence: CC0 1.0 (original text written for this project).
+Do not read the prompts aloud. Read each prompt silently, think for a few seconds, then speak
+freely in your own words for the stated time. There are no right answers. Pauses, 'um', and
+laughter are fine. Never share private details such as addresses, passwords, or full names.
+
+[TR-UNS-01] Speak for about 60 seconds. Suggested style: relaxed, everyday.
+    Describe a normal weekday for you, from the moment you wake up until you go to bed. What do you enjoy most, and what would you change?
+
+[TR-UNS-02] Speak for about 60 seconds. Suggested style: storytelling.
+    Tell the story of a trip or journey you remember well. Where did you go, who was with you, and what happened that you still think about?
+
+[TR-UNS-03] Speak for about 60 seconds. Suggested style: clear, step by step.
+    Explain how to cook a meal you know well, as if the listener has never cooked before. Name the ingredients and go through each step in order.
+
+[TR-UNS-04] Speak for about 60 seconds. Suggested style: enthusiastic.
+    Talk about a film, book, game, or show you enjoyed recently. What is it about, and why would you recommend it to a friend?
+
+[TR-UNS-05] Speak for about 60 seconds. Suggested style: warm, descriptive.
+    Describe the place where you grew up. What did it look like, sound like, and smell like? Which places there were important to you?
+
+[TR-UNS-06] Speak for about 60 seconds. Suggested style: animated, a little annoyed.
+    Talk about something small that annoyed you recently, such as a delay, a broken device, or bad weather. What happened, and how did you deal with it?
+
+[TR-UNS-07] Speak for about 60 seconds. Suggested style: patient, teaching.
+    Pick a hobby or skill you know well and teach it to a complete beginner. What should they do first, and what mistakes should they avoid?
+
+[TR-UNS-08] Speak for about 60 seconds. Suggested style: thoughtful, slower.
+    What are you looking forward to in the next year? Talk about your plans, your hopes, and anything you feel unsure about.
+
+[TR-UNS-09] Speak for about 60 seconds. Suggested style: persuasive.
+    Is it better to live in a big city or in the countryside? Give your opinion and argue for it with reasons and examples from your own life.
+
+[TR-UNS-10] Speak for about 60 seconds. Suggested style: lively, laughing if it comes naturally.
+    Tell a story about a time something funny or surprising happened to you or to someone you know. Set the scene, then tell it the way you would tell a friend.
+
+-- Reserve prompts (use these if you finish early or dislike a prompt above) --
+  * If you had a free day with no duties at all, how would you spend it?
+  * Describe a person who had a strong, positive effect on your life.
+  * Explain the rules of a sport or game you like.
+  * What is a piece of technology you could not live without, and why?
+  * Talk about the weather and the seasons where you live. Which season do you like best?
+  * Describe your favourite place to relax and what you do there.
+
+==============================================================================
+END OF TRAINING SCRIPT. Thank you. Save your recordings and make a backup copy.
+==============================================================================

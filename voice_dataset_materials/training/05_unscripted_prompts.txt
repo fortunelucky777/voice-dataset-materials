@@ -1,0 +1,54 @@
+==============================================================================
+UNSCRIPTED CONVERSATIONAL PROMPTS
+10 prompts, about 10.0 minutes of speech
+==============================================================================
+Source: Original (this project). Licence: CC0 1.0 (original text written for this project).
+Do not read the prompts aloud. Read each prompt silently, think for a few seconds, then speak
+freely in your own words for the stated time. There are no right answers. Pauses, 'um', and
+laughter are fine. Never share private details such as addresses, passwords, or full names.
+
+HOW TO READ
+- Read only the sentence text. Do not read the IDs in [square brackets].
+- Words in (round brackets) are style hints. Do not read them aloud.
+- Read at your normal pace, in your natural voice and accent.
+- Leave about one second of silence between sentences.
+- If you make a mistake, pause, then read the whole sentence again.
+- Take a short break and drink water at every BREAK line.
+
+[TR-UNS-01] Speak for about 60 seconds. Suggested style: relaxed, everyday.
+    Describe a normal weekday for you, from the moment you wake up until you go to bed. What do you enjoy most, and what would you change?
+
+[TR-UNS-02] Speak for about 60 seconds. Suggested style: storytelling.
+    Tell the story of a trip or journey you remember well. Where did you go, who was with you, and what happened that you still think about?
+
+[TR-UNS-03] Speak for about 60 seconds. Suggested style: clear, step by step.
+    Explain how to cook a meal you know well, as if the listener has never cooked before. Name the ingredients and go through each step in order.
+
+[TR-UNS-04] Speak for about 60 seconds. Suggested style: enthusiastic.
+    Talk about a film, book, game, or show you enjoyed recently. What is it about, and why would you recommend it to a friend?
+
+[TR-UNS-05] Speak for about 60 seconds. Suggested style: warm, descriptive.
+    Describe the place where you grew up. What did it look like, sound like, and smell like? Which places there were important to you?
+
+[TR-UNS-06] Speak for about 60 seconds. Suggested style: animated, a little annoyed.
+    Talk about something small that annoyed you recently, such as a delay, a broken device, or bad weather. What happened, and how did you deal with it?
+
+[TR-UNS-07] Speak for about 60 seconds. Suggested style: patient, teaching.
+    Pick a hobby or skill you know well and teach it to a complete beginner. What should they do first, and what mistakes should they avoid?
+
+[TR-UNS-08] Speak for about 60 seconds. Suggested style: thoughtful, slower.
+    What are you looking forward to in the next year? Talk about your plans, your hopes, and anything you feel unsure about.
+
+[TR-UNS-09] Speak for about 60 seconds. Suggested style: persuasive.
+    Is it better to live in a big city or in the countryside? Give your opinion and argue for it with reasons and examples from your own life.
+
+[TR-UNS-10] Speak for about 60 seconds. Suggested style: lively, laughing if it comes naturally.
+    Tell a story about a time something funny or surprising happened to you or to someone you know. Set the scene, then tell it the way you would tell a friend.
+
+-- Reserve prompts (use these if you finish early or dislike a prompt above) --
+  * If you had a free day with no duties at all, how would you spend it?
+  * Describe a person who had a strong, positive effect on your life.
+  * Explain the rules of a sport or game you like.
+  * What is a piece of technology you could not live without, and why?
+  * Talk about the weather and the seasons where you live. Which season do you like best?
+  * Describe your favourite place to relax and what you do there.

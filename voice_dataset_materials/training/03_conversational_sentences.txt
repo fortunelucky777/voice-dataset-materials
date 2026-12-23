@@ -1,0 +1,260 @@
+==============================================================================
+CONVERSATIONAL SENTENCES (TATOEBA CC0 + ORIGINAL SUPPLEMENT)
+239 sentences, 2196 words, about 15.7 minutes at 140 words per minute
+==============================================================================
+Sources: Tatoeba (English, CC0 subset), licence CC0 1.0; plus original sentences, licence CC0 1.0 (original text written for this project).
+Read these as you would say them in a real conversation. Let questions sound like questions
+and let exclamations have energy.
+
+HOW TO READ
+- Read only the sentence text. Do not read the IDs in [square brackets].
+- Words in (round brackets) are style hints. Do not read them aloud.
+- Read at your normal pace, in your natural voice and accent.
+- Leave about one second of silence between sentences.
+- If you make a mistake, pause, then read the whole sentence again.
+- Take a short break and drink water at every BREAK line.
+
+-- Everyday sentences --
+[TR-CNV-001] Things are slowly getting better, but we're quickly running out of time.
+[TR-CNV-002] I'll have a talk with Tom and ask him not to do that anymore.
+[TR-CNV-003] Tom always calls me by the wrong name, but I never correct him.
+[TR-CNV-004] Have computers done more good than harm?
+[TR-CNV-005] That's what I was telling Tom the other day at Mary's.
+[TR-CNV-006] I'll put your number in my phone and send you a text.
+[TR-CNV-007] My opinion changed as I saw and learned more.
+[TR-CNV-008] There's a robot after me.
+[TR-CNV-009] Can I ask you a few personal questions?
+[TR-CNV-010] It sounds like you guys have a healthy relationship.
+[TR-CNV-011] I had no idea how interesting sea stars were.
+[TR-CNV-012] I don't know who told you you're not worth it, but they were wrong.
+[TR-CNV-013] I still have such a long way to go!
+[TR-CNV-014] I didn't answer your question.
+[TR-CNV-015] Now you're speaking my language.
+[TR-CNV-016] Tom wouldn't really do something like that, would he?
+[TR-CNV-017] Give me one good reason why I should trust you.
+[TR-CNV-018] Your language learning goals may be different from mine.
+[TR-CNV-019] Can you believe that they're giving these out for free?
+[TR-CNV-020] I self-published my first book.
+[TR-CNV-021] That's a decision to be made by all of us together.
+[TR-CNV-022] If you had to describe yourself as an animal, which one would it be?
+[TR-CNV-023] To tell the truth, I've never actually met Tom.
+[TR-CNV-024] Did you run into Tom in the city yesterday?
+[TR-CNV-025] If you could go back in time, what year would you travel to?
+[TR-CNV-026] You weren't prepared for the questions we asked.
+[TR-CNV-027] Why is everyone always talking about Tom?
+[TR-CNV-028] If no one has told you they love you today, I love you.
+[TR-CNV-029] I don't have much confidence.
+[TR-CNV-030] I was just making conversation.
+[TR-CNV-031] What are the steps you need to take to get from here to there?
+[TR-CNV-032] I knew you would say that, which is exactly why I brought Tom.
+[TR-CNV-033] I didn't look, because I was afraid of what I might see.
+[TR-CNV-034] Don't talk to me before I've had my coffee.
+[TR-CNV-035] Why does Tom have to make everything about him?
+[TR-CNV-036] This is the first time I've run into a situation like this.
+[TR-CNV-037] If something could change, what would you want it to be?
+[TR-CNV-038] When is your new book going to be published?
+[TR-CNV-039] Don't make me come down there!
+[TR-CNV-040] What you would not like for yourself, do not wish it for others.
+[TR-CNV-041] Does this look like confidence?
+[TR-CNV-042] I'm going to have to ask you to get off my property.
+[TR-CNV-043] Make sure you save everything before you turn it off.
+[TR-CNV-044] I remember how it started.
+[TR-CNV-045] Do you think you could drive? I'm feeling tired.
+[TR-CNV-046] Follow your own path and let people talk.
+[TR-CNV-047] Unlike me, Tom has lived here his whole life.
+[TR-CNV-048] This was supposed to be our special day.
+[TR-CNV-049] What if my red is your yellow, and my yellow is your blue?
+[TR-CNV-050] If anyone finds out about this, we're in big trouble.
+[TR-CNV-051] I told him to stop, but he kept doing it.
+[TR-CNV-052] I love each and every one of you from the bottom of my heart.
+[TR-CNV-053] What does the situation look like for you right now?
+[TR-CNV-054] I wish I could learn every language in the world.
+[TR-CNV-055] You know, you could do more to help out around the house.
+[TR-CNV-056] I've decided to wait two more months before leaving.
+[TR-CNV-057] Just keep it or throw it away if you don't need it.
+[TR-CNV-058] I felt like I understood him, even though we didn't see eye to eye.
+[TR-CNV-059] Nobody asked for my opinion.
+[TR-CNV-060] I love sitting next to you and reading while you play games.
+[TR-CNV-061] I have three dollars left.
+[TR-CNV-062] I can see you put a lot of thought into this present.
+[TR-CNV-063] This isn't what I would choose to do on a Saturday night.
+[TR-CNV-064] It's the first time in my life I've felt so connected with someone.
+[TR-CNV-065] Please let service animals do their jobs.
+[TR-CNV-066] English is my second language.
+[TR-CNV-067] I can't pay attention to all those things at once.
+[TR-CNV-068] I'm almost done with training.
+[TR-CNV-069] What will you miss about your previous job?
+[TR-CNV-070] I've heard that word before, but I'm not sure what it means.
+[TR-CNV-071] I always raise my hand, but the teacher never calls on me.
+[TR-CNV-072] That's probably when I will be available during the week.
+[TR-CNV-073] Have you ever asked yourself why Tom might think such a thing?
+[TR-CNV-074] I haven't heard that one yet!
+[TR-CNV-075] My theory explains everything.
+[TR-CNV-076] You never signed the agreement.
+[TR-CNV-077] This is where the problem lies!
+[TR-CNV-078] That would make me feel better about where things are now.
+[TR-CNV-079] I'm sorry I forgot to call you back yesterday.
+[TR-CNV-080] What exactly is dark energy?
+[TR-CNV-081] Have you had a glass of water recently?
+[TR-CNV-082] Please give us a heads-up next time.
+[TR-CNV-083] We had to do one push-up for every minute we were late.
+[TR-CNV-084] If money was no object, what would you do all day?
+[TR-CNV-085] I've got very little energy.
+[TR-CNV-086] I got up early this morning, so I'm more tired than usual.
+[TR-CNV-087] Are you guys ready to order or do you still need a few minutes?
+[TR-CNV-088] What's your favorite family tradition?
+[TR-CNV-089] You've just made things harder for yourself.
+[TR-CNV-090] You wouldn't treat someone else like that, so don't do it to yourself.
+[TR-CNV-091] I do learn things, and I guess that's what's important.
+[TR-CNV-092] Why won't you let me figure it out myself for once?
+[TR-CNV-093] What can you even do about these problems?
+[TR-CNV-094] What is your favorite website?
+[TR-CNV-095] Are you trying to drive me out of business?
+[TR-CNV-096] Tom told me you were in charge around here.
+[TR-CNV-097] No one has ever said anything like that to me before.
+[TR-CNV-098] We should show our work.
+[TR-CNV-099] I'm willing to answer questions.
+[TR-CNV-100] It wasn't too cold when I took that picture.
+[TR-CNV-101] When are you guys going to watch the movie?
+[TR-CNV-102] So what's going on with that project you were working on?
+[TR-CNV-103] Is this the original version?
+[TR-CNV-104] Who could fill Tom's shoes?
+[TR-CNV-105] What do you like the most and least about working in this industry?
+[TR-CNV-106] Please tell Tom I'm going to be a few minutes late.
+[TR-CNV-107] If you could choose to do anything for a day, what would it be?
+[TR-CNV-108] Never do today what you can put off until tomorrow.
+[TR-CNV-109] I couldn't do any research because the internet was down.
+[TR-CNV-110] Put the books back where you found them.
+[TR-CNV-111] Thank you for making it clear exactly who you are.
+[TR-CNV-112] My mother loves football.
+[TR-CNV-113] You can probably read this without my help.
+[TR-CNV-114] Who was your favorite teacher in school and why?
+[TR-CNV-115] Is there any evidence to support that claim?
+[TR-CNV-116] We'll get through it together.
+[TR-CNV-117] You'll be stronger together.
+[TR-CNV-118] You just have to stay where you are!
+[TR-CNV-119] Consider the environment you've created.
+[TR-CNV-120] We aren't getting any younger.
+[TR-CNV-121] Who knows what the end of the day has in store for us?
+[TR-CNV-122] Did you guys think Tom was into heavy metal or something?
+[TR-CNV-123] Why is winter so much longer than every other season?
+[TR-CNV-124] Is your glass half full or half empty?
+[TR-CNV-125] No matter how many times I correct him, he keeps making the same mistake.
+[TR-CNV-126] I'm not actually from here.
+[TR-CNV-127] Cookie is named after a dog we once had.
+[TR-CNV-128] You didn't tell me you were going to be meeting with Tom today.
+[TR-CNV-129] I wonder why Tom explains things so much better than Mary.
+[TR-CNV-130] I know exactly what you're talking about, but I can't remember what it's called.
+[TR-CNV-131] Did Tom say anything about where he was going?
+[TR-CNV-132] It's the sort of thing I'm interested in, as you can probably tell.
+[TR-CNV-133] I failed the test because I didn't study hard enough.
+[TR-CNV-134] Tell me about a time you made a mistake.
+[TR-CNV-135] Other than that, I'm just putting one foot in front of the other.
+[TR-CNV-136] I'm going to need some help with the project.
+[TR-CNV-137] My voice does not sound like that!
+[TR-CNV-138] Please hold for an important message.
+[TR-CNV-139] Remember, this is top secret.
+[TR-CNV-140] I hope you won't go telling people my secret.
+[TR-CNV-141] Why am I always hungry?
+[TR-CNV-142] How would your best friend describe you?
+[TR-CNV-143] What was your biggest failure?
+[TR-CNV-144] Let's get started on that project.
+[TR-CNV-145] Please let me know if there is anything I can do to help.
+[TR-CNV-146] How do I talk to a human being about this?
+[TR-CNV-147] We'll go there when the leaves start changing color.
+[TR-CNV-148] I think in multiple languages.
+[TR-CNV-149] Thanks for doing your part.
+[TR-CNV-150] Could it be possible that you don't know the whole story?
+[TR-CNV-151] We have no hope of changing anything if we don't think change is possible.
+[TR-CNV-152] It's not my first time with this kind of weather.
+[TR-CNV-153] There's so much left to do with our lives.
+[TR-CNV-154] I've already seen people do that quite a few times before.
+[TR-CNV-155] I don't believe it for a minute!
+[TR-CNV-156] He's my long-lost brother.
+[TR-CNV-157] I asked if Tom could explain the rules of the game to us.
+[TR-CNV-158] All of that sounds great to me!
+[TR-CNV-159] We gave him the apple.
+[TR-CNV-160] We need to stop at the gas station and fill up.
+[TR-CNV-161] Together we can make voice recognition better for everyone.
+[TR-CNV-162] In that game you play a cat, just exploring the world.
+[TR-CNV-163] If you're not here within five minutes, the deal is off.
+[TR-CNV-164] I feel this way around the same time every year.
+[TR-CNV-165] You both did very well.
+[TR-CNV-166] I wish her a year of peace and happiness.
+[TR-CNV-167] It says something similar to what I was saying, except it goes further.
+[TR-CNV-168] What's something you wouldn't change about yourself?
+[TR-CNV-169] Why did you tell Tom you didn't know whether Mary was going?
+[TR-CNV-170] Do dogs and cats really not get along?
+[TR-CNV-171] Nobody knows my real name.
+[TR-CNV-172] I'm writing this from space.
+[TR-CNV-173] Are you saying that for any particular reason?
+[TR-CNV-174] What is your favorite game or sport to watch and play?
+[TR-CNV-175] I left my book here and now it's gone.
+[TR-CNV-176] Do you spend a lot of money on clothes?
+[TR-CNV-177] I used to work with Tom back at my old job.
+[TR-CNV-178] I mostly need conversation practice.
+[TR-CNV-179] How can you speak our secret language?
+[TR-CNV-180] Most of what I know, I know from what my parents told me.
+[TR-CNV-181] Don't try to be in two places at the same time.
+[TR-CNV-182] Did you enjoy the philosophy class?
+[TR-CNV-183] If you're right, this may be the most important thing we've ever discovered.
+[TR-CNV-184] I couldn't understand what they were saying because they were speaking a foreign language.
+[TR-CNV-185] There is no need to run!
+[TR-CNV-186] Write your name and phone number on the list.
+[TR-CNV-187] How long do you expect to work for this company?
+[TR-CNV-188] My phone was very expensive.
+[TR-CNV-189] What decade does this take place in?
+[TR-CNV-190] I saw them a few months before they got big.
+[TR-CNV-191] These kittens are so cute, I can't stand it!
+[TR-CNV-192] I've been called worse things by better people.
+[TR-CNV-193] You are beautiful and perfect.
+[TR-CNV-194] What could I do differently to get what I want out of life?
+[TR-CNV-195] Sorry, I need to be alone with my thoughts for a while.
+[TR-CNV-196] It began moving toward us.
+[TR-CNV-197] You're the best dog in the world!
+[TR-CNV-198] Does every black hole create a new universe?
+[TR-CNV-199] That's something I'll never understand.
+[TR-CNV-200] Who would you want to play you in a movie of your life?
+[TR-CNV-201] I have several jobs here.
+[TR-CNV-202] Describe your perfect company.
+[TR-CNV-203] All any of us can do is find our own purpose.
+[TR-CNV-204] We're about thirty minutes away.
+[TR-CNV-205] If that's true, why didn't you tell me sooner?
+[TR-CNV-206] What three things are most important to you in your job?
+[TR-CNV-237] We usually measure the garage before making any big decision.
+[TR-CNV-238] It was a pleasure to watch television in such a casual, leisurely way.
+[TR-CNV-239] The boy's voice was full of joy as he pointed at the noisy toy.
+
+-- Numbers, dates, and times --
+[TR-CNV-207] My phone number is five five five, zero one four two.
+[TR-CNV-208] The meeting starts at nine thirty on Tuesday morning.
+[TR-CNV-209] She was born on the twenty-first of March, nineteen ninety-eight.
+[TR-CNV-210] That comes to forty-seven dollars and sixty cents, please.
+[TR-CNV-211] Our flight leaves at a quarter past six on Friday, August the twelfth.
+[TR-CNV-212] Count with me: one, two, three, four, five, six, seven, eight, nine, ten.
+[TR-CNV-213] Roughly three thousand people came to the concert last weekend.
+[TR-CNV-214] It was minus fifteen degrees outside when we woke up.
+[TR-CNV-215] He finished the race in second place, just behind the champion.
+[TR-CNV-216] Is the appointment on Wednesday the thirtieth or Thursday the thirty-first?
+[TR-CNV-217] Two thirds of the class passed with a score above eighty percent.
+[TR-CNV-218] In January and February, the days here are short and cold.
+[TR-CNV-219] We moved into this house in October of two thousand and eleven.
+[TR-CNV-220] Take bus number sixteen and get off at the fourth stop.
+[TR-CNV-221] The recipe needs one and a half cups of flour and a pinch of salt.
+
+-- Expressive sentences (follow the style hint in round brackets) --
+[TR-CNV-222] (excited) Oh wow, I can't believe we actually won!
+[TR-CNV-223] (warm) Thank you so much; that really means a lot to me.
+[TR-CNV-224] (doubtful) Hmm, I'm not sure that's such a good idea.
+[TR-CNV-225] (surprised) Wait, what? Are you serious right now?
+[TR-CNV-226] (apologetic) Sorry about that; it was completely my fault.
+[TR-CNV-227] (urgent) Hurry up, or we're going to miss the train!
+[TR-CNV-228] (polite) Excuse me, could you tell me where the nearest pharmacy is?
+[TR-CNV-229] (calm) No worries, take your time; there's no rush at all.
+[TR-CNV-230] (annoyed) Ugh, I've been stuck in traffic for over an hour.
+[TR-CNV-231] (cheerful) Happy birthday! I hope you have a wonderful day.
+[TR-CNV-232] (amused) Long story short, we ended up laughing about the whole thing.
+[TR-CNV-233] (quiet) To be honest, I'm a little nervous about tomorrow.
+[TR-CNV-234] (announcer) Good morning, everyone, and welcome to the show!
+[TR-CNV-235] (whisper-soft) Shh, keep your voice down; the baby is sleeping.
+[TR-CNV-236] (relaxed) Well, better late than never, I suppose.

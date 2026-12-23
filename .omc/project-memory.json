@@ -1,0 +1,59 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1798040498484,
+  "projectRoot": "/home/mercury/projects/personal/voice-dataset-materials",
+  "techStack": {
+    "languages": [],
+    "frameworks": [],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {},
+  "hotPaths": [
+    {
+      "path": "voice_dataset_materials/recording_instructions.md",
+      "accessCount": 1,
+      "lastAccessed": 1798041295845,
+      "type": "file"
+    },
+    {
+      "path": "voice_dataset_materials/sources.md",
+      "accessCount": 1,
+      "lastAccessed": 1798041327731,
+      "type": "file"
+    },
+    {
+      "path": "voice_dataset_materials/README.md",
+      "accessCount": 1,
+      "lastAccessed": 1798041368740,
+      "type": "file"
+    },
+    {
+      "path": "tools/original_balanced_sentences.txt",
+      "accessCount": 1,
+      "lastAccessed": 1798041526351,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

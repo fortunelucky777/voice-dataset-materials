@@ -1,0 +1,181 @@
+==============================================================================
+PHONETICALLY BALANCED SENTENCES (ORIGINAL; REPLACES HARVARD SENTENCES)
+164 sentences, 1403 words, about 10.0 minutes at 140 words per minute
+==============================================================================
+Source: Original (this project). Licence: CC0 1.0 (original text written for this project).
+These short sentences were written for this dataset in the style of the Harvard Sentences.
+They replace the Harvard Sentences, which have no clear licence (see sources.md).
+Read them clearly and evenly.
+
+HOW TO READ
+- Read only the sentence text. Do not read the IDs in [square brackets].
+- Words in (round brackets) are style hints. Do not read them aloud.
+- Read at your normal pace, in your natural voice and accent.
+- Leave about one second of silence between sentences.
+- If you make a mistake, pause, then read the whole sentence again.
+- Take a short break and drink water at every BREAK line.
+
+[TR-PHB-001] The chef chopped fresh chives for the cheese sauce.
+[TR-PHB-002] A thin layer of frost covered the garden path.
+[TR-PHB-003] Hang the wet towels on the line to dry.
+[TR-PHB-004] The young judge enjoyed a quiet lunch by the river.
+[TR-PHB-005] Three gray geese flew low over the marsh.
+[TR-PHB-006] The old clock in the hall chimes every hour.
+[TR-PHB-007] Bright yellow leaves drifted down the narrow stream.
+[TR-PHB-008] She measured the cloth twice before cutting it.
+[TR-PHB-009] Push the heavy box under the wooden bench.
+[TR-PHB-010] The baker pulled warm loaves out of the oven.
+[TR-PHB-011] Thick fog rolled in from the bay at dawn.
+[TR-PHB-012] The puppy chewed a hole in my left shoe.
+[TR-PHB-013] Keep the spare keys in the top drawer.
+[TR-PHB-014] The orange juice tasted sharp and sweet.
+[TR-PHB-015] Smooth stones lined the edge of the pond.
+[TR-PHB-016] The choir sang a joyful tune at noon.
+[TR-PHB-017] Wash the brushes before the paint dries.
+[TR-PHB-018] A flock of sheep grazed on the steep hill.
+[TR-PHB-019] The treasure map was hidden behind the bookshelf.
+[TR-PHB-020] Fresh bread and butter make a simple lunch.
+[TR-PHB-021] Slide the thin card through the narrow slot.
+[TR-PHB-022] The girl with the purple scarf waved goodbye.
+[TR-PHB-023] Rain tapped softly on the tin roof all night.
+[TR-PHB-024] The carpenter shaved the edge of the oak door.
+[TR-PHB-025] Choose the ripe peaches from the large basket.
+[TR-PHB-026] The teacher drew a large circle on the board.
+[TR-PHB-027] Both brothers share a room above the garage.
+[TR-PHB-028] The fox jumped over the fence and vanished.
+[TR-PHB-029] Fold the blanket and put it on the shelf.
+[TR-PHB-030] The vision of the valley stayed with her for years.
+[TR-PHB-031] The usual bus was late because of the snow.
+[TR-PHB-032] Watch the kettle so the water does not boil over.
+[TR-PHB-033] The path through the woods was muddy and dark.
+[TR-PHB-034] A brown moth circled the porch light.
+[TR-PHB-035] He bought a cheap watch at the village shop.
+[TR-PHB-036] Stack the clean plates beside the kitchen sink.
+[TR-PHB-037] The thirsty hikers shared the last of the water.
+[TR-PHB-038] Our neighbor grows huge pumpkins every autumn.
+[TR-PHB-039] The zipper on this jacket is stuck again.
+[TR-PHB-040] Check the oil before a long drive north.
+[TR-PHB-041] The noisy crowd enjoyed the royal parade.
+[TR-PHB-042] Leather gloves kept her fingers warm and dry.
+[TR-PHB-043] The ferry leaves the dock at half past five.
+[TR-PHB-044] Shake the rug outside to get rid of the dust.
+[TR-PHB-045] The author signed each book with a green pen.
+[TR-PHB-046] The beige curtains matched the rug in the lounge.
+[TR-PHB-047] Jump over the puddle or your socks will get soaked.
+[TR-PHB-048] The farmer fed the chickens just after sunrise.
+[TR-PHB-049] Thunder shook the windows of the old cottage.
+[TR-PHB-050] The lazy cat stretched out in a patch of sun.
+[TR-PHB-051] The bridge was closed for repairs until July.
+[TR-PHB-052] A jar of honey sat on the breakfast table.
+[TR-PHB-053] The athlete took a deep breath before the jump.
+[TR-PHB-054] Dry the dishes with the striped cloth.
+[TR-PHB-055] The voyage across the ocean took nineteen days.
+[TR-PHB-056] The mechanic checked the brakes and changed a tire.
+[TR-PHB-057] Bring a warm coat, for the nights are cold.
+[TR-PHB-058] The road forks just beyond the third oak tree.
+[TR-PHB-059] Fresh snow crunched under their heavy boots.
+[TR-PHB-060] The child gave the smooth shell to her father.
+[TR-PHB-061] Cut the string and open the brown parcel.
+[TR-PHB-062] The owl watched the field from a high branch.
+[TR-PHB-063] A thick rope held the boat against the pier.
+[TR-PHB-064] The pilot thanked the crew after a smooth landing.
+[TR-PHB-065] Sugar and spice give the cake its rich flavor.
+[TR-PHB-066] The final choice surprised the whole village.
+[TR-PHB-067] Wild roses grew along the crumbling stone wall.
+[TR-PHB-068] The plumber found a leak beneath the bathroom floor.
+[TR-PHB-069] Mix the flour with milk until the batter is smooth.
+[TR-PHB-070] A pair of ducks paddled across the quiet lake.
+[TR-PHB-071] He hung his cap on a hook by the door.
+[TR-PHB-072] Turn left at the bank and walk two blocks.
+[TR-PHB-073] The fishing boats came home with the evening tide.
+[TR-PHB-074] Cheerful voices drifted up from the street below.
+[TR-PHB-075] The squirrel buried an acorn beneath the hedge.
+[TR-PHB-076] The lighthouse flashed its beam through the mist.
+[TR-PHB-077] Young children learn quickly through play.
+[TR-PHB-078] The tailor stitched a patch on the worn sleeve.
+[TR-PHB-079] Please shut the gate so the goats stay inside.
+[TR-PHB-080] A bowl of cherries sat beside the cash register.
+[TR-PHB-081] Each student chose a topic for the short speech.
+[TR-PHB-082] The yogurt was thick, cold, and slightly sour.
+[TR-PHB-083] Tie the boat to the post with a strong knot.
+[TR-PHB-084] The explosion of color at sunset amazed the tourists.
+[TR-PHB-085] Heavy trucks rumbled over the wooden bridge.
+[TR-PHB-086] Grab a chair and join us by the fire.
+[TR-PHB-087] The shepherd whistled, and the dog ran back at once.
+[TR-PHB-088] Purple grapes hung in bunches from the vine.
+[TR-PHB-089] The lane was too narrow for the wide cart.
+[TR-PHB-090] Jill packed cheese, crackers, and a jug of water.
+[TR-PHB-091] The moon rose above the roofs of the sleeping town.
+[TR-PHB-092] A gentle voice read the story to the class.
+[TR-PHB-093] The measure of good soil is how well the plants grow.
+[TR-PHB-094] Thick wool socks are best for winter hikes.
+[TR-PHB-095] The goalkeeper caught the ball with both hands.
+[TR-PHB-096] The clown juggled five oranges without dropping one.
+[TR-PHB-097] Mother's birthday falls on the fourth of June.
+[TR-PHB-098] The shallow pool was perfect for young swimmers.
+[TR-PHB-099] The scent of pine filled the mountain cabin.
+[TR-PHB-100] Park the truck beside the red barn.
+[TR-PHB-101] A long queue formed outside the new bakery.
+[TR-PHB-102] The thermometer showed eighty degrees by noon.
+[TR-PHB-103] Hold the ladder steady while I climb.
+[TR-PHB-104] The tourists took pictures of the huge waterfall.
+[TR-PHB-105] Oil the hinge so the gate stops squeaking.
+[TR-PHB-106] Either road will lead you to the beach.
+[TR-PHB-107] The frog leaped off the log with a splash.
+[TR-PHB-108] Rinse the spinach well and chop it fine.
+[TR-PHB-109] The casual visitor rarely finds the hidden garden.
+[TR-PHB-110] Our team scored twice in the final minute.
+[TR-PHB-111] Ask the clerk for change before you board the bus.
+[TR-PHB-112] A row of shiny coins lay on the counter.
+[TR-PHB-113] The toddler laughed at the bouncing rubber ball.
+[TR-PHB-114] Peel the potatoes and boil them until soft.
+[TR-PHB-115] The trail beside the canal is good for cycling.
+[TR-PHB-116] The speaker's voice was rough after the long lecture.
+[TR-PHB-117] Bring your own mug to the morning meeting.
+[TR-PHB-118] The southern coast enjoys mild weather all year.
+[TR-PHB-119] A square of chocolate melted in his pocket.
+[TR-PHB-120] The jeweler polished the ring until it shone.
+[TR-PHB-121] The huge oak gave shade to the whole yard.
+[TR-PHB-122] Thin slices of ham went into each sandwich.
+[TR-PHB-123] The rooster crowed long before the sun came up.
+[TR-PHB-124] Lock the shed and hang the key on the nail.
+[TR-PHB-125] The pleasure of a warm bath is hard to beat.
+[TR-PHB-126] The mayor opened the new library with a short speech.
+[TR-PHB-127] Use the side door, since the front step is wet.
+[TR-PHB-128] The kite rose higher with each gust of wind.
+[TR-PHB-129] Fresh herbs give the stew a lively taste.
+[TR-PHB-130] The joiner chose smooth birch for the toy chest.
+[TR-PHB-131] The shoes by the door are covered in mud.
+[TR-PHB-132] Throw the ball back over the hedge, please.
+[TR-PHB-133] The quiz had twenty questions about world geography.
+[TR-PHB-134] Fog hid the top half of the tall tower.
+[TR-PHB-135] The goat chewed through the rope and wandered off.
+[TR-PHB-136] The vase of tulips brightened the dull hallway.
+[TR-PHB-137] Each morning the postman whistles the same tune.
+[TR-PHB-138] The yacht's white sails shone in the morning light.
+[TR-PHB-139] Chill the dough for an hour before you roll it.
+[TR-PHB-140] The usual route was blocked by a fallen branch.
+[TR-PHB-141] The dentist showed the boy how to brush well.
+[TR-PHB-142] Join the two wires and wrap them with tape.
+[TR-PHB-143] The cabin's roof was green with thick moss.
+[TR-PHB-144] Hot chocolate warmed us after the long sleigh ride.
+[TR-PHB-145] The panel awarded first prize to the youngest painter.
+[TR-PHB-146] The thrush sang from the top of the hedge.
+[TR-PHB-147] Bees buzzed around the jar of peach jam.
+[TR-PHB-148] The center of the storm shifted further east.
+[TR-PHB-149] Scrub the pan until the burnt edges are gone.
+[TR-PHB-150] The oyster farm lies just beyond the point.
+[TR-PHB-151] The puzzle had a piece missing from the corner.
+[TR-PHB-152] Look both ways before you cross the road.
+[TR-PHB-153] The echo of his footsteps filled the tunnel.
+[TR-PHB-154] Juicy plums weighed down the slender branches.
+[TR-PHB-155] The stall on the corner sells fresh fish on Fridays.
+[TR-PHB-156] The coach praised the team for their effort.
+[TR-PHB-157] A soft cushion made the hard bench bearable.
+[TR-PHB-158] The engineer checked each joint of the steel frame.
+[TR-PHB-159] Water the ferns once the soil feels dry.
+[TR-PHB-160] The children built a fort out of cardboard boxes.
+[TR-PHB-161] The cashier counted the change twice to be sure.
+[TR-PHB-162] A thin thread of smoke rose from the chimney.
+[TR-PHB-163] The loyal dog waited by the gate each evening.
+[TR-PHB-164] Store the cheese in a cool, dry place.
